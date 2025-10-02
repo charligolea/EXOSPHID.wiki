@@ -517,6 +517,39 @@ These formulations follow the approach described by [W. Huebner & Mukherjee, 201
 
 - Gómez de Olea Ballester, C. (2025). *Photolysis of Lunar Water in the Exosphere and on the Surface*. Master’s Thesis, Technische Universität München, 65 pp.
 
-- Richardson, J. D., Wang, C., & Paularena, K. I. (2001). The solar wind: from solar minimum to solar maximum. *Advances in Space Research*, 27(3), 471–479. https://doi.org/10.1016/S0273-1177(01)00074-6
+- Richardson, J. D., Wang, C., & Paularena, K. I. (2001). The solar wind: from solar minimum to solar maximum. *Advances in Space Research*, 27(3), 471–479.  
+  [https://doi.org/10.1016/S0273-1177(01)00074-6](https://doi.org/10.1016/S0273-1177(01)00074-6)
 
-- Combi, M., Harris, W., & Smyth, W. (2004). Gas Dynamics and Kinetics in the Cometary Coma: Theory and Observations. *Comets II*.
+- Huebner, W., & Mukherjee, J. (2015). Photoionization and photodissociation rates in solar and blackbody radiation fields. *Planetary and Space Science*, 106, 11–45.  
+  [https://doi.org/10.1016/J.PSS.2014.11.022](https://doi.org/10.1016/J.PSS.2014.11.022)
+
+- Budzien, S. A., Festou, M. C., & Feldman, P. D. (1994). Solar Flux Variability and the Lifetimes of Cometary H₂O and OH. *Icarus*.  
+  [https://doi.org/10.1006/icar.1994.1014](https://doi.org/10.1006/icar.1994.1014)
+
+- Huebner, W. F., Keady, J. J., & Lyon, S. P. (1992). Solar Photo Rates for Planetary Atmospheres and Atmospheric Pollutants. *Astrophysics and Space Science*, 195, 1–294.  
+  [https://doi.org/10.1007/BF00644558](https://doi.org/10.1007/BF00644558)
+
+- Rottman, G. J. (1998). Observations of the Sun at Ultraviolet Wavelengths: 1 TO 400 NM. In J. C. Hall (Ed.), *Solar Analogs: Characteristics and Optimum Candidates* (p. 31).
+
+- Rohatgi-Mukherjee, K. K. (1978). *Fundamentals of Photochemistry*. New Age International. ISBN: 9780852265667
+
+- Heays, A., Bosman, A., & van Dishoeck, E. (2017). Photodissociation and photoionisation of atoms and molecules of astrophysical interest. *Astronomy & Astrophysics*, 602.  
+  [https://doi.org/10.1051/0004-6361/201628742](https://doi.org/10.1051/0004-6361/201628742)
+
+- Wu, C. Y. R., & Chen, F. Z. (1993). Velocity distributions of hydrogen atoms and hydroxyl radicals produced through solar photodissociation of water. *Journal of Geophysical Research*, 98(E4), 7415–7435.  
+  [https://doi.org/10.1029/92JE03016](https://doi.org/10.1029/92JE03016)
+
+- Crovisier, J. (1989). The photodissociation of water in cometary atmospheres. *Astronomy & Astrophysics*, 213, 459–464.
+
+- Mortimer, R. G. (2008). Chapter 22. In *Physical Chemistry* (3rd ed.). Elsevier Academic Press.
+
+- Molski, M., & Konarski, J. (1992). Expansion of the Rotational Energy of Diatomic Molecules into a Continued Fraction. *Acta Physica Polonica A*, 81(4–5), 495–501.
+
+- Angelova, M. N., Dobrev, V. K., & Frank, A. (2004). Revisiting the quantum group symmetry of diatomic molecules. *The European Physical Journal D*, 31(1), 27–37.  
+  [https://doi.org/10.1140/epjd/e2004-00111-6](https://doi.org/10.1140/epjd/e2004-00111-6)
+
+- Barber, R. J., Tennyson, J., Harris, G. J., & Tolchenov, R. N. (2006). A high-accuracy computed water line list. *Monthly Notices of the Royal Astronomical Society*, 368(3), 1087–1094.  
+  [https://doi.org/10.1111/j.1365-2966.2006.10184.x](https://doi.org/10.1111/j.1365-2966.2006.10184.x)
+
+- Herzberg, G. (1945). *Molecular Spectra and Molecular Structure. Vol. 2: Infrared and Raman Spectra of Polyatomic Molecules*. Van Nostrand Reinhold.
+
