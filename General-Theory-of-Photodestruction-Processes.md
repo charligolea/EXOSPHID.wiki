@@ -349,7 +349,7 @@ Note that the rotational quantum number $J$ takes half-integer values (e.g., $J=
 As vibrational contributions seem to dominate over rotational kinetic energies, we shall assess which excited vibrational level should be included in the model. For that, we compare the thermal populations of the vibrational levels $v=0$ and $v=1$ using the Boltzmann factor:
 
 $$
-\frac{N_{v=1}}{N_{v=0}} = \exp\!\left(-\frac{\Delta E}{k_\mathrm{B}T}\right)
+\frac{N_{v=1}}{N_{v=0}} = \exp\ \left(-\frac{\Delta E}{k_\mathrm{B}T}\right)
 $$
 
 where $\Delta E = E_{v=1}-E_{v=0}$ is the vibrational energy gap, $k_\mathrm{B}$ is Boltzmann’s constant and $T$ the absolute temperature.
@@ -386,7 +386,7 @@ Since $N_{v=1}/N_{v=0}\ll 1$, we assume $OH$ and $H_2$ populations to be overwhe
 
 ### 2.10. Vibro-Rotational Energy Approximation for Water
 
-For water (H₂O), three vibrational modes exist [@Shimanouchi1972]:  
+For water (H₂O), three vibrational modes exist ([Shimanouchi, 1972](https://apps.dtic.mil/sti/citations/ADD095224)):  
 
 - Symmetric stretch (a₁): 3657 cm⁻¹ (0.45 eV)  
 - Bending mode (a₂): 1595 cm⁻¹ (0.20 eV)  
@@ -553,3 +553,4 @@ These formulations follow the approach described by [W. Huebner & Mukherjee, 201
 
 - Herzberg, G. (1945). *Molecular Spectra and Molecular Structure. Vol. 2: Infrared and Raman Spectra of Polyatomic Molecules*. Van Nostrand Reinhold.
 
+- Shimanouchi, T. (1972). *Tables of Molecular Vibrational Frequencies, Consolidated Volume I*. National Standard Reference Data Series (NSRDS), No. 39. U.S. Department of Commerce, National Bureau of Standards, National Institute of Standards and Technology (NIST), Washington, D.C.  
