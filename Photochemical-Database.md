@@ -363,3 +363,40 @@ Photodestruction rates were calculated with photoionisation cross-sectional data
 </p>
 
 <p align="center"><b>Figure 9.1:</b> Photodestruction rates for Neon</p>
+
+
+## References
+
+- Gómez de Olea Ballester, C. (2025). *Photolysis of Lunar Water in the Exosphere and on the Surface*. Master’s Thesis, Technische Universität München, 65 pp.
+  [URL](https://mediatum.ub.tum.de/node?id=1784196)
+
+- **Huebner, W., & Mukherjee, J.** (2015). Photoionization and photodissociation rates in solar and blackbody radiation fields. *Planetary and Space Science*, 106, 11–45.  
+  [DOI](https://doi.org/10.1016/J.PSS.2014.11.022) | [URL](https://www.sciencedirect.com/science/article/pii/S003206331400381X)
+
+- **Huebner, W. F., Keady, J. J., & Lyon, S. P.** (1992). Solar Photo Rates for Planetary Atmospheres and Atmospheric Pollutants. *Astrophysics and Space Science*, 195, 1–294.  
+  [DOI](https://doi.org/10.1007/BF00644558) | [URL](https://ui.adsabs.harvard.edu/abs/1992Ap%26SS.195....)
+
+- **Huebner, W. F., Carpenter, C. W.** (1979). Solar Photo Rate Coefficients.  
+  [URL](https://ui.adsabs.harvard.edu/abs/1979STIN...8024243H/abstract)
+
+- **Budzien, S. A., Festou, M. C., & Feldman, P. D.** (1994). Solar Flux Variability and the Lifetimes of Cometary H₂O and OH. *Icarus*.  
+  [DOI](https://doi.org/10.1006/icar.1994.1014) | [URL](https://www.sciencedirect.com/science/article/pii/S0019103584710141)
+
+- **Crovisier, J.** (1989). The photodissociation of water in cometary atmospheres. *Astronomy & Astrophysics*, 213, 459–464.
+  [URL](https://ui.adsabs.harvard.edu/abs/1989A%26A...213..459C/abstract)
+
+- **Kronebusch, P.L. & Berkowitz, J.** (1976). *Photodissociative ionization in the 21–41 eV region: O₂, N₂, CO, NO, CO₂, H₂O, NH₃ and CH₄*. International Journal of Mass Spectrometry and Ion Physics, **22**(3), 283–306.  
+  [DOI](https://doi.org/10.1016/0020-7381(76)80088-5) | [URL](https://www.sciencedirect.com/science/article/pii/0020738176800885)  
+
+- **van Dishoeck, E.F. & Dalgarno, A.** (1984). *The dissociation of OH and OD in comets by solar radiation*. Icarus, **59**(3), 305–313.  
+  [DOI](https://doi.org/10.1016/0019-1035(84)90104-0) | [URL](https://ui.adsabs.harvard.edu/abs/1984Icar...59..305V)  
+
+- **Hänninen, Kari.** (2018). *The Role of Excited Oxygen Molecules in the Formation of the Secondary Ozone Layer at 87 to 97 km*. Environment and Ecology Research, **6**, 74–85.  
+  [DOI](https://doi.org/10.13189/eer.2018.060107) | [URL](https://www.researchgate.net/publication/324518174_The_Role_of_Excited_Oxygen_Molecules_in_the_Formation_of_the_Secondary_Ozone_Layer_at_87_to_97_km)
+
+- **Broad, John T. & Reinhardt, William P.** (1976). *One- and two-electron photoejection from H⁻: A multichannel J-matrix calculation*. Physical Review A, **14**(6), 2159–2173.  
+  [DOI](https://doi.org/10.1103/PhysRevA.14.2159) | [URL](https://ui.adsabs.harvard.edu/abs/1976PhRvA..14.2159B)  
+
+- **Marr, G.V. & West, J.B.** (1976). *Absolute Photoionization Cross-Section Tables for Helium, Neon, Argon and Krypton in the VUV Spectral Regions*. Atomic Data and Nuclear Data Tables, **18**, 497.  
+  [DOI](https://doi.org/10.1016/0092-640X(76)90015-2) | [URL](https://ui.adsabs.harvard.edu/abs/1976ADNDT..18..497M)  
+
