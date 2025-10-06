@@ -248,12 +248,7 @@ E_{\nu,J} = E_v + E_J + E_{\text{coupled}}
 $$
 
 
-### 2.8. Predissociation
-
-**To be completed**
-
-
-### 2.9. Application to OH and H₂
+### 2.8. Application to OH and H₂
 
 In the following section, these expressions will be applied to the OH radical and molecular hydrogen (H₂), using their respective spectroscopic constants.  The goal is to compute the population distribution of rotational and vibrational levels for typical exospheric temperatures.  
 
@@ -479,6 +474,45 @@ where $E_{e^-}$ is the kinetic energy of the ejected electron.
 <p align="center"><b>Figure 4:</b> Example of dissociative photoionisation reaction for water</p>
 
 ---
+
+### 3.4. Predissociation and its treatment in `EXOSPHID`
+
+When a molecule absorbs energy and transitions into a state whose total energy exceeds that of its separated components, **dissociation** occurs.  Above this **dissociation limit**, energy is no longer quantized, forming a **continuum** instead of discrete energy levels. In this **dissociative state**, the molecule becomes unstable and breaks apart into its constituent atoms or fragments almost instantaneously (typically within the duration of a single vibrational cycle) [(TU Braunschweig)](http://www.pci.tu-bs.de/aggericke/PC4e/Kap_III/Praediss.htm).
+
+Predissociation involves an internal conversion process between an excited bound state (A) and a dissociative state (B). When these states intersect energetically, a coupling between them allows the molecule to transition from state A to state B. The vibrational states near this intersection region are partially coupled to translational motion, enabling the molecule to dissociate **without requiring the full dissociation energy** of state A.
+
+Beyond the energy range affected by predissociation, discrete spectral lines reappear. This suggests that at higher vibrational levels, the coupling between states A and B is no longer effective.
+
+In some cases, external factors, such as photon interactions—can induce predissociation. This is explicitly considered in the `EXOSPHID` model (photon-induced predissociation). Within `EXOSPHID`, the only species where predissociation must be accounted for is the hydroxyl radical (OH). To model this effect, energy partitioning is handled differently, as shown below:
+
+$$
+\Delta E_{\text{trans}} = E_{\text{parent}} + (E_{\text{photon}} - E_{\text{electronic, prediss. state}} - E_{\text{vibro-rotational, prediss. state}})
+$$
+
+where:  
+- $\Delta E_{\text{trans}}$ = translational energy available to the dissociation products  
+- $E_{\text{parent}}$ = energy of the parent molecule  
+- $E_{\text{photon}}$ = energy of the incoming photon  
+- $E_{\text{electronic, prediss. state}}$ = energy of the electronically excited (predissociative) state  
+- $E_{\text{vibro-rotational, prediss. state}}$ = vibrational and rotational energy of the excited molecule  
+
+In `EXOSPHID`, the photon excites the OH radical to a higher electronic state, which may also include elevated vibro-rotational energy levels.  
+The predissociated state is inherently unstable; thus, `EXOSPHID` assumes that the molecule dissociates almost immediately after excitation, **without requiring additional bond-breaking energy**. The excitation already promotes the molecule into the energy continuum, where dissociation is effectively spontaneous.
+
+The following table summarizes the electronic energies of relevant OH states used in `EXOSPHID`. These values are obtained from the [NIST Chemistry WebBook](https://webbook.nist.gov/chemistry/) and additional referenced data.
+
+| Species Label | Electronic State | Energy (eV) × Conversion Factor |
+|----------------|------------------|---------------------------------|
+| OH(X²Π) or OH | Ground state | 0.00|
+| OH(A²Σ⁺), OH(A²Σ⁺, v′=3), OH(A²Σ⁺, v′=2) | Excited state | 4.05|
+| OH(¹Σ⁺) | Excited state | 4.05|
+| OH(¹²Δ / ²²Π) | Excited state | 6.50|
+| OH(B²Σ) | Excited state | 8.65|
+| OH(D²Σ) | Excited state | 10.18|
+
+**TO DO**: comment on vibrational level $v'=3$
+
+---
 ---
 
 ## 4. Photodestruction Rates
@@ -554,3 +588,6 @@ These formulations follow the approach described by [W. Huebner & Mukherjee, 201
 - Herzberg, G. (1945). *Molecular Spectra and Molecular Structure. Vol. 2: Infrared and Raman Spectra of Polyatomic Molecules*. Van Nostrand Reinhold.
 
 - Shimanouchi, T. (1972). *Tables of Molecular Vibrational Frequencies, Consolidated Volume I*. National Standard Reference Data Series (NSRDS), No. 39. U.S. Department of Commerce, National Bureau of Standards, National Institute of Standards and Technology (NIST), Washington, D.C.  
+
+- Technische Universität Braunschweig. (n.d.). *Dissociation and Predissociation*. Retrieved October 6, 2025, [URL](http://www.pci.tu-bs.de/aggericke/PC4e/Kap_III/Praediss.htm) — Auf diesem Webangebot gilt die Datenschutzerklärung der TU Braunschweig mit Ausnahme der Abschnitte VI, VII und VIII.
+
