@@ -379,7 +379,7 @@ Since $N_{v=1}/N_{v=0}\ll 1$, we assume $OH$ and $H_2$ populations to be overwhe
 
 ---
 
-### 2.10. Vibro-Rotational Energy Approximation for Water
+### 2.10. Vibro-Rotational Energy Approximation for $H_2O$, $HO_2$, $H_2O_2$
 
 For water (H₂O), three vibrational modes exist ([Shimanouchi, 1972](https://apps.dtic.mil/sti/citations/ADD095224)):  
 
@@ -410,6 +410,9 @@ For low $J$ values, the resulting rotational energies are relatively small compa
 
 Thus, as for $OH$ and $H_2$, the vibrational energy dominates the internal excitation of $H_2O$, and rotational contributions can often be treated as second-order corrections.
 
+To determine the vibrational energy levels of HO₂ and H₂O₂, we relied on experimental spectroscopic data for the fundamental modes of each molecule (see [NIST Chemistry WebBook](https://webbook.nist.gov/chemistry/)). For HO₂, the bending and O–O stretching modes were considered, while for H₂O₂ we included the O–O stretch, H–O–O bending, and low-frequency torsional motion. In both cases, the OH stretching modes were retained as the most relevant high-energy vibrations, as they dominate the bond dissociation processes (HO₂ → OH + O, H₂O₂ → 2 OH). The final vibrational energies used for `EXOSPHID` are **0.43 eV for HO₂** and **0.45 eV for H₂O₂**.
+
+The rotational contribution to the total energy was estimated using the rotational constants and considering the lowest rotational excitation (J=1). For both HO₂ and H₂O₂, this contribution is negligible compared to the vibrational energies, particularly the OH stretch. Therefore, for the purposes of our analysis and discussion of bond dissociation energies, the rotational energy can be safely ignored.
 
 ---
 
