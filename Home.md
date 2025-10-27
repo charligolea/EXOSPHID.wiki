@@ -1,6 +1,6 @@
 <table>
 <tr>
-<td style="vertical-align: top; padding-right: 30px;">
+<td style="vertical-align: top; padding-right: 45px;">
 
 # EXOSPHID WIKI
 
