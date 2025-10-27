@@ -26,11 +26,11 @@ Such an approach enables a more accurate representation of the temporal and spec
 
 ### 1.2. Solar Photon Flux vs. Wavelength
 
-The solar photon flux $\Phi(\lambda)$ is defined as the number of photons striking each unit of area per unit of time at a given wavelength $\lambda$. It varies significantly across the spectrum, with higher fluxes in the visible and near-UV regions.  
+The solar photon flux $\Phi(\lambda)$ is defined as the wavelength ($\lambda$) dependent number of photons striking each unit of area per unit of time at a given distance to the sun. It varies significantly across the spectrum, with higher fluxes in the visible and near-UV regions.  
 
 However, although the *EUV* and far-UV regions exhibit lower photon fluxes, they are still crucial to photochemistry due to their high photon energies. 
 
-A typical spectrum of the solar photon flux as a function of wavelength is shown below. It includes two representative cases: one for the **quiet Sun** (solar minimum) and another for the **active Sun** (solar maximum), illustrating how $\Phi(\lambda)$ varies with solar activity.  
+A typical spectrum of the solar photon flux at 1 A.U. (Astronomical Units) from the Sun is shown below. It includes two representative cases: one for the **quiet Sun** (solar minimum) and another for the **active Sun** (solar maximum), illustrating how $\Phi(\lambda)$ varies with solar activity.  
 
 Each wavelength range contributes differently to photochemical pathways. For instance, photons with wavelengths shorter than 242 nm (corresponding to energies above 5.11 eV) are particularly important for the ionisation and dissociation of water. Below this wavelength threshold, photons possess enough energy to be absorbed by water molecules, triggering photodestruction processes.
 
@@ -40,11 +40,9 @@ Each wavelength range contributes differently to photochemical pathways. For ins
 <img width="600" alt="SolarFlux1" src="https://github.com/user-attachments/assets/4cab2d40-05b5-459a-ae2a-7ec95c486746" />
 </p>
 
-<p align="center"><b>Figure 1:</b> Full solar photon spectrum for quiet and active Sun. </p>
+<p align="center"><b>Figure 1:</b> Solar photon fluxes for quiet and active Sun at 1 A.U. </p>
 
 ---
-
-Following the approach of [W.F. Huebner, Keady, & Lion, 1992](https://ui.adsabs.harvard.edu/abs/1992Ap&SS.195....1H) and [W. Huebner & Mukherjee, 2015](https://www.sciencedirect.com/science/article/pii/S003206331400381X) , the solar flux data, although originally provided in wavelength bins, are shown here as continuous curves to better illustrate spectral trends.  
 
 Unlike the smooth curve of an ideal blackbody radiator, the solar photon flux spectrum exhibits significant fine structure, particularly at shorter wavelengths. These spectral fluctuations arise from atomic and molecular emission and absorption lines in the solar atmosphere, especially in the chromosphere and corona, where high-energy processes dominate ([Rottman, 1998](http://www2.lowell.edu/users/jch/workshop/gjr/gjr.html)).
 
@@ -260,6 +258,10 @@ Note that the rotational quantum number $J$ takes half-integer values (e.g., $J=
 
 ### Vibro-Rotational Energies of OH and H₂
 
+<table style="margin: 0 auto; border-collapse: collapse;">
+<tr>
+<td style="vertical-align: top; padding: 10px;">
+
 **Table 1.** Calculated vibro-rotational energies in cm⁻¹ for ground state OH ($X\^2\Pi$).
 
 | v | J        | $E_\mathrm{vib}$ | $E_\mathrm{rot}$ | $E_\mathrm{coupled}$ | $E_\mathrm{tot}$ (eV) |
@@ -274,7 +276,8 @@ Note that the rotational quantum number $J$ takes half-integer values (e.g., $J=
 | 2 | 3/2      | 8528             | 65.08            | 0.00                 | 1.07 |
 | … | …        | …                | …                | …                    | … |
 
----
+</td>
+<td style="vertical-align: top; padding: 10px;">
 
 **Table 2.** Calculated vibro-rotational energies in cm⁻¹ for excited OH ($A\^2\Sigma^+$).  
 
@@ -290,11 +293,15 @@ Note that the rotational quantum number $J$ takes half-integer values (e.g., $J=
 | 2 | 3/2      | 9875             | 70.89            | 1.36                 | 1.23 |
 | … | …        | …                | …                | …                    | … |
 
----
+
+</td>
+</tr>
+<tr>
+<td  style="vertical-align: top; padding: 10px;">
 
 **Table 3.** Calculated vibro-rotational energies in cm⁻¹ for excited OH ($D\^2\Sigma$).  
 
-| v | J   | E_vib (cm⁻¹) | E_rot (cm⁻¹) | E_coupled (cm⁻¹) | E_tot (eV) |
+| v | J        | $E_\mathrm{vib}$ | $E_\mathrm{rot}$ | $E_\mathrm{coupled}$ | $E_\mathrm{tot}$ (eV) |
 |---|-----|---------------|---------------|------------------|------------|
 | 0 | 1/2 | 1477          | 11.41         | 0.00             | 0.18       |
 | 0 | 3/2 | 1477          | 57.04         | 0.00             | 0.19       |
@@ -306,11 +313,12 @@ Note that the rotational quantum number $J$ takes half-integer values (e.g., $J=
 | 2 | 3/2 | 7385          | 57.04         | 0.00             | 0.92       |
 | … | …   | …             | …             | …                | … |
 
----
+</td>
+<td  style="vertical-align: top; padding: 10px;">
 
 **Table 4.** Calculated vibro-rotational energies in cm⁻¹ for excited OH ($B\^2\Sigma$).  
 
-| v | J   | E_vib (cm⁻¹) | E_rot (cm⁻¹) | E_coupled (cm⁻¹) | E_tot (eV) |
+| v | J        | $E_\mathrm{vib}$ | $E_\mathrm{rot}$ | $E_\mathrm{coupled}$ | $E_\mathrm{tot}$ (eV) |
 |---|-----|---------------|---------------|------------------|------------|
 | 0 | 1/2 | 330           | 3.81          | 0.00             | 0.04       |
 | 0 | 3/2 | 330           | 19.06         | 0.00             | 0.04       |
@@ -322,11 +330,15 @@ Note that the rotational quantum number $J$ takes half-integer values (e.g., $J=
 | 2 | 3/2 | 1650          | 19.06         | 0.00             | 0.21       |
 | … | …   | …             | …             | …                | … |
 
----
+</td>
+</tr>
+</table>
+
+<div align="center">
 
 **Table 5.** Calculated vibro-rotational energies for H₂ in the ground electronic state.  
 
-| v | J | E_vib (cm⁻¹) | E_rot (cm⁻¹) | E_coupled (cm⁻¹) | E_tot (eV) |
+| v | J        | $E_\mathrm{vib}$ | $E_\mathrm{rot}$ | $E_\mathrm{coupled}$ | $E_\mathrm{tot}$ (eV) |
 |---|---|---------------|---------------|------------------|------------|
 | 0 | 0 | 2231          | 0.00          | 0.00             | 0.28       |
 | 0 | 1 | 2231          | 121.52        | 3.06             | 0.29       |
@@ -338,6 +350,8 @@ Note that the rotational quantum number $J$ takes half-integer values (e.g., $J=
 | 2 | 1 | 11761         | 121.52        | 15.31            | 1.48       |
 | 2 | 2 | 11761         | 363.42        | 45.93            | 1.51       |
 | … | … | …             | …             | …                | … |
+
+</div>
 
 ---
 
@@ -486,7 +500,7 @@ Predissociation involves an internal conversion process between an excited bound
 
 Beyond the energy range affected by predissociation, discrete spectral lines reappear. This suggests that at higher vibrational levels, the coupling between states A and B is no longer effective.
 
-In some cases, external factors, such as photon interactions—can induce predissociation. This is explicitly considered in the `EXOSPHID` model (photon-induced predissociation). Within `EXOSPHID`, the only species where predissociation must be accounted for is the hydroxyl radical (OH). To model this effect, energy partitioning is handled differently, as shown below:
+In some cases, external factors, such as photon interactions, can induce predissociation. This is explicitly considered in the `EXOSPHID` model (photon-induced predissociation). Within `EXOSPHID`, the only species where predissociation must be accounted for is the hydroxyl radical (OH). To model this effect, energy partitioning is handled differently, as shown below:
 
 $$
 \Delta E_{\text{trans}} = E_{\text{parent}} + (E_{\text{photon}} - E_{\text{electronic, prediss. state}} - E_{\text{vibro-rotational, prediss. state}})
@@ -520,7 +534,7 @@ The following table summarizes the electronic energies of relevant OH states use
 
 ## 4. Photodestruction Rates
 
-An essential component in the modeling of planetary and exospheric environments is the rate at which neutral atoms and molecules are destroyed by solar photons. The likelihood of these reactions is characterized by the photodestruction cross section $\sigma(\lambda)$, which quantifies the wavelength-dependent probability of photoabsorption by an isolated molecule or atom in a photon-intensity normalized radiation field ([Heays, Bosman, & Dishoeck, 2017 ](https://www.aanda.org/articles/aa/abs/2017/06/aa28742-16/aa28742-16.html)).
+An essential component in the modeling of planetary and exospheric environments is the rate at which neutral atoms and molecules are destroyed by solar photons. The likelihood of these reactions is characterized by the photoabsorption cross section $\sigma(\lambda)$, which quantifies the wavelength-dependent probability of absorption by an isolated molecule or atom in a photon-intensity normalized radiation field ([Heays, Bosman, & Dishoeck, 2017 ](https://www.aanda.org/articles/aa/abs/2017/06/aa28742-16/aa28742-16.html)).
 
 ### 4.1. Photodestruction Rate Coefficient
 
@@ -553,44 +567,52 @@ These formulations follow the approach described by [W. Huebner & Mukherjee, 201
 ## 📖 References
 
 - Gómez de Olea Ballester, C. (2025). *Photolysis of Lunar Water in the Exosphere and on the Surface*. Master’s Thesis, Technische Universität München, 65 pp.
+  [URL](https://mediatum.ub.tum.de/node?id=1784196)
 
 - Richardson, J. D., Wang, C., & Paularena, K. I. (2001). The solar wind: from solar minimum to solar maximum. *Advances in Space Research*, 27(3), 471–479.  
-  [https://doi.org/10.1016/S0273-1177(01)00074-6](https://doi.org/10.1016/S0273-1177(01)00074-6)
+  [DOI](https://doi.org/10.1016/S0273-1177(01)00074-6) | [URL](https://www.sciencedirect.com/science/article/pii/S0273117701000746)
 
 - Huebner, W., & Mukherjee, J. (2015). Photoionization and photodissociation rates in solar and blackbody radiation fields. *Planetary and Space Science*, 106, 11–45.  
-  [https://doi.org/10.1016/J.PSS.2014.11.022](https://doi.org/10.1016/J.PSS.2014.11.022)
+  [DOI](https://doi.org/10.1016/J.PSS.2014.11.022) | [URL](https://www.sciencedirect.com/science/article/pii/S003206331400381X)
 
 - Budzien, S. A., Festou, M. C., & Feldman, P. D. (1994). Solar Flux Variability and the Lifetimes of Cometary H₂O and OH. *Icarus*.  
-  [https://doi.org/10.1006/icar.1994.1014](https://doi.org/10.1006/icar.1994.1014)
+  [DOI](https://doi.org/10.1006/icar.1994.1014) | [URL](https://www.sciencedirect.com/science/article/pii/S0019103584710141)
 
 - Huebner, W. F., Keady, J. J., & Lyon, S. P. (1992). Solar Photo Rates for Planetary Atmospheres and Atmospheric Pollutants. *Astrophysics and Space Science*, 195, 1–294.  
-  [https://doi.org/10.1007/BF00644558](https://doi.org/10.1007/BF00644558)
+  [DOI](https://doi.org/10.1007/BF00644558) | [URL](https://www.researchgate.net/publication/234519282_Solar_Photo_Rates_for_Planetary_Atmospheres_and_Atmospheric_Pollutants)
 
 - Rottman, G. J. (1998). Observations of the Sun at Ultraviolet Wavelengths: 1 TO 400 NM. In J. C. Hall (Ed.), *Solar Analogs: Characteristics and Optimum Candidates* (p. 31).
+  [URL](http://www2.lowell.edu/users/jch/workshop/gjr/gjr.html)
 
 - Rohatgi-Mukherjee, K. K. (1978). *Fundamentals of Photochemistry*. New Age International. ISBN: 9780852265667
+  [URL](http://www.nupeg.ufrn.br/downloads/fotoquimica/fundamentals_photochemistry.pdf)
 
 - Heays, A., Bosman, A., & van Dishoeck, E. (2017). Photodissociation and photoionisation of atoms and molecules of astrophysical interest. *Astronomy & Astrophysics*, 602.  
-  [https://doi.org/10.1051/0004-6361/201628742](https://doi.org/10.1051/0004-6361/201628742)
+  [DOI](https://doi.org/10.1051/0004-6361/201628742) | [URL](https://www.aanda.org/articles/aa/abs/2017/06/aa28742-16/aa28742-16.html)
 
 - Wu, C. Y. R., & Chen, F. Z. (1993). Velocity distributions of hydrogen atoms and hydroxyl radicals produced through solar photodissociation of water. *Journal of Geophysical Research*, 98(E4), 7415–7435.  
-  [https://doi.org/10.1029/92JE03016](https://doi.org/10.1029/92JE03016)
+  [DOI](https://doi.org/10.1029/92JE03016) | 
 
 - Crovisier, J. (1989). The photodissociation of water in cometary atmospheres. *Astronomy & Astrophysics*, 213, 459–464.
+  [URL](https://ui.adsabs.harvard.edu/abs/1989A%26A...213..459C/abstract)
 
 - Mortimer, R. G. (2008). Chapter 22. In *Physical Chemistry* (3rd ed.). Elsevier Academic Press.
+  [URL](https://cetiquimica2.wordpress.com/wp-content/uploads/2015/02/phy51k4l_k3m15try_m0rt1m3r.pdf)
 
 - Molski, M., & Konarski, J. (1992). Expansion of the Rotational Energy of Diatomic Molecules into a Continued Fraction. *Acta Physica Polonica A*, 81(4–5), 495–501.
+  [URL](https://www.researchgate.net/publication/270394881_Expansion_of_the_Rotational_Energy_of_Diatomic_Molecules_into_a_Continued_Fraction)
 
 - Angelova, M. N., Dobrev, V. K., & Frank, A. (2004). Revisiting the quantum group symmetry of diatomic molecules. *The European Physical Journal D*, 31(1), 27–37.  
-  [https://doi.org/10.1140/epjd/e2004-00111-6](https://doi.org/10.1140/epjd/e2004-00111-6)
+  [DOI](https://doi.org/10.1140/epjd/e2004-00111-6) | [URL](https://arxiv.org/abs/cond-mat/0312326)
 
 - Barber, R. J., Tennyson, J., Harris, G. J., & Tolchenov, R. N. (2006). A high-accuracy computed water line list. *Monthly Notices of the Royal Astronomical Society*, 368(3), 1087–1094.  
-  [https://doi.org/10.1111/j.1365-2966.2006.10184.x](https://doi.org/10.1111/j.1365-2966.2006.10184.x)
+  [DOI](https://doi.org/10.1111/j.1365-2966.2006.10184.x) | [URL](https://arxiv.org/abs/astro-ph/0601236)
 
 - Herzberg, G. (1945). *Molecular Spectra and Molecular Structure. Vol. 2: Infrared and Raman Spectra of Polyatomic Molecules*. Van Nostrand Reinhold.
+  [URL](https://archive.org/details/in.ernet.dli.2015.177114/page/n1/mode/2up)
 
 - Shimanouchi, T. (1972). *Tables of Molecular Vibrational Frequencies, Consolidated Volume I*. National Standard Reference Data Series (NSRDS), No. 39. U.S. Department of Commerce, National Bureau of Standards, National Institute of Standards and Technology (NIST), Washington, D.C.  
+  [URL](https://apps.dtic.mil/sti/citations/ADD095224)
 
 - Technische Universität Braunschweig. (n.d.). *Dissociation and Predissociation*. Retrieved October 6, 2025, [URL](http://www.pci.tu-bs.de/aggericke/PC4e/Kap_III/Praediss.htm) — Auf diesem Webangebot gilt die Datenschutzerklärung der TU Braunschweig mit Ausnahme der Abschnitte VI, VII und VIII.
 
