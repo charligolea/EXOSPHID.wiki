@@ -1,10 +1,10 @@
 # Photochemical Database
 
-`EXOSPHID` provides a modular framework to study photochemical loss pathways of neutral and ionic species in surface-bounded exospheres of airless bodies. Any chemical species may be added by following the methodology described in the [`methods`](https://github.com/charligolea/EXOSPHID/tree/main/methods) subfolder. The script also describes how to obtain and include solar fluxes, cross-sectional data, and photodestruction rates for a given species.
+`EXOSPHID` provides a modular framework to study photochemical loss pathways of neutral and ionic species in surface-bounded exospheres of airless bodies. Any chemical species may be added by following the methodology described in the [`methods/`](https://github.com/charligolea/EXOSPHID/tree/main/methods) subfolder. The script also describes how to obtain and include solar fluxes, cross-sectional data, and photodestruction rates for a given species.
 
 Currently, `EXOSPHID` features a built-in database containing information on photodestruction mechanisms for 9 atomic and molecular species ($\mathrm{H_2O}$, $\mathrm{OH}$, $\mathrm{H_2}$, $\mathrm{H}$, $\mathrm{H^-}$, $\mathrm{HO_2}$, $\mathrm{H_2O_2}$, $\mathrm{He}$, $\mathrm{Ne}$), drawing from a range of disciplines including classical photochemistry, atmospheric and cometary space photochemistry, and recent studies on the exospheric and surface-bound water cycle processes on the Moon.  
 
-The database includes details such as photodestruction pathways, branching ratios, photon absorption cross sections, solar flux distributions, reaction thresholds, and photodestruction rates. These rates are derived from literature and original thesis work.  
+The database, which may be found, updated and expanded in [`src/database/species/`](https://github.com/charligolea/EXOSPHID/tree/main/src/database/species/), includes details such as photodestruction pathways, branching ratios, photon absorption cross sections, solar flux distributions, reaction thresholds, and photodestruction rates. These rates are derived from literature and original thesis work.  
 
 For further references, [Gómez de Olea Ballester, 2026](https://mediatum.ub.tum.de/node?id=1784196) presents a chronological overview of representative literature in the field, reviewed and categorized by topic.
 
