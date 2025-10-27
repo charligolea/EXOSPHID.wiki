@@ -1,4 +1,4 @@
-# Numerical Benchmark Results
+# Performance & Benchmark
 
 This document summarizes the **numerical performance of the `photobenchmark` function** from [`benchmark/benchmark.jl`](https://github.com/charligolea/EXOSPHID/tree/main/benchmark) for various exospheric species. The benchmark evaluates execution time, memory usage, and garbage collection during the simulation of photolysis reactions.
 
