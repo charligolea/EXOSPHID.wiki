@@ -42,18 +42,18 @@ This section compiles available data on the exothermic velocities of the photopr
 
 **Table 2** illustrates the photolysis pathways for water and provides a compilation of exothermic photoproduct velocities derived from the literature, while **Table 2** presents photodestruction rates for water under both active and quiet Sun conditions.  
 
-#### Table 2 — Water photodestruction pathways and product exothermic velocities from existing publications (from [Gómez de Olea B., 2025](url))
+#### Table 2 — Water photodestruction pathways and product exothermic velocities from existing publications (from [Gómez de Olea B., 2025](https://mediatum.ub.tum.de/node?id=1784196))
 
 <p align="center">
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/20e72cd4-7b7c-493b-81fe-851e672ec32b" />
 </p>
 
-* [[1]](url): M.C. Festou (1981)
-* [[2]](url): Crovisier (1989)
-* [[3]](url): M. R. Combi (1996)
-* [[4]](url): M. Combi, Harris, and Smyth (2004)
-* [[5]](url): Tenishev, M. Combi, and Davidsson (2008)
-* [[6]](url): Slanger and Black (1982)
+* [[1]](https://ui.adsabs.harvard.edu/abs/1981A&A....95...69F/abstract): M.C. Festou (1981)
+* [[2]](https://ui.adsabs.harvard.edu/abs/1989A%26A...213..459C/abstract): Crovisier (1989)
+* [[3]](https://www.sciencedirect.com/science/article/pii/S0019103596901505): M. R. Combi (1996)
+* [[4]](https://ui.adsabs.harvard.edu/abs/2004ApJ...327.1026C/abstract): M. Combi, Harris, and Smyth (2004)
+* [[5]](https://ui.adsabs.harvard.edu/abs/2008ApJ...685..659T/abstract): Tenishev, M. Combi, and Davidsson (2008)
+* [[6]](https://pubs.aip.org/aip/jcp/article-abstract/77/5/2432/771490/Photodissociative-channels-at-1216-A-for-H2O-NH3?redirectedFrom=fulltext): Slanger and Black (1982)
 
 
 #### 2.1.1. First dissociation pathway: $H_2O + \gamma \rightarrow OH(X^2\Pi) + H$
@@ -66,7 +66,7 @@ This is the most dominant photodestruction reaction (73.3–78.4 % occurrence), 
 
 <p align="center"><b>Figure 2:</b> Product exothermic velocities for dominant water photodissociation process.</p>
 
-Simulation results are shown with error bars corresponding to half the standard deviation on each side.  Within their uncertainties, these results encompass all previous measurements across the three main dissociation wavelength bands.  Minor modifications have been introduced in how `EXOSPHID` handles these reactions compared to the results reported in [Gómez de Olea B., 2025](url).  As a result, almost no differences are observed between the two datasets.
+Simulation results are shown with error bars corresponding to half the standard deviation on each side.  Within their uncertainties, these results encompass all previous measurements across the three main dissociation wavelength bands.  Minor modifications have been introduced in how `EXOSPHID` handles these reactions compared to the results reported in [Gómez de Olea B., 2025](https://mediatum.ub.tum.de/node?id=1784196).  As a result, almost no differences are observed between the two datasets.
 
 
 ---
@@ -83,9 +83,9 @@ The double dissociation pathway for water is a particularly interesting case stu
 
 The introduction of vibro-rotational energy effects in `EXOSPHID`, together with a more simplified treatment of double photodissociation, has visibly improved the model’s results, especially for the heavier product, oxygen (O).  
 
-Reported oxygen velocities in the Lyman-α range show good agreement with [Slanger & Black, 1982](url), and with [Combi, Harris, & Smyth, 2004](url) for the 984–1357 Å wavelength band.  
+Reported oxygen velocities in the Lyman-α range show good agreement with [Slanger & Black, 1982](https://pubs.aip.org/aip/jcp/article-abstract/77/5/2432/771490/Photodissociative-channels-at-1216-A-for-H2O-NH3?redirectedFrom=fulltext), and with [Combi, Harris, & Smyth, 2004](https://ui.adsabs.harvard.edu/abs/2004ApJ...327.1026C/abstract) for the 984–1357 Å wavelength band.  
 
-For hydrogen, it should be noted that the results from `EXOSPHID` represent the average velocity of both the first hydrogen atom produced during water photodissociation and the second hydrogen atom generated in the subsequent OH destruction. This could lead to slight deviations from the results reported in the literature. Nevertheless, the model’s predictions remain consistent with [Combi, 1996](url) within the 984–1357 Å band.
+For hydrogen, it should be noted that the results from `EXOSPHID` represent the average velocity of both the first hydrogen atom produced during water photodissociation and the second hydrogen atom generated in the subsequent OH destruction. This could lead to slight deviations from the results reported in the literature. Nevertheless, the model’s predictions remain consistent with [Combi, 1996](https://www.sciencedirect.com/science/article/pii/S0019103596901505) within the 984–1357 Å band.
 
 
 ---
@@ -98,7 +98,7 @@ For hydrogen, it should be noted that the results from `EXOSPHID` represent the 
 
 <p align="center"><b>Figure 4:</b> Product exothermic velocities for third water photodissociation process.</p>
 
-This reaction occurs at lower probability than the double dissociation pathway but across all absorption bands.  `EXOSPHID` results still follow the trends in [Gómez de Olea B., 2025](url), with velocities higher than [Combi, 1996] for the Lyman-α and 984–1357 Å bands but lower for the 1357-1860 Å.  They seem to align with [Festou, 1981] for Lyman-α. 
+This reaction occurs at lower probability than the double dissociation pathway but across all absorption bands.  `EXOSPHID` results still follow the trends in [Gómez de Olea B., 2025](https://mediatum.ub.tum.de/node?id=1784196), with velocities higher than [Combi, 1996](https://www.sciencedirect.com/science/article/pii/S0019103596901505) for the Lyman-α and 984–1357 Å bands but lower for the 1357-1860 Å.  They seem to align with [Festou, 1981](https://ui.adsabs.harvard.edu/abs/1981A&A....95...69F/abstract) for Lyman-α. 
 
 It remains unknown where further discrepancies for these reaction might be arising from.
 
@@ -114,9 +114,9 @@ It remains unknown where further discrepancies for these reaction might be arisi
 
 In the 1357–1860 Å absorption band, the available energy is insufficient to produce electronically excited OH and H.  
 
-The incorporation of vibro-rotational energy effects in `EXOSPHID` already introduces significant improvements in the reported exothermic velocities of the products in both the Lyman-α and the 984–1357 Å bands, compared to [Gómez de Olea B., 2025](url).  
+The incorporation of vibro-rotational energy effects in `EXOSPHID` already introduces significant improvements in the reported exothermic velocities of the products in both the Lyman-α and the 984–1357 Å bands, compared to [Gómez de Olea B., 2025](https://mediatum.ub.tum.de/node?id=1784196).  
 
-One possible explanation for the remaining discrepancies is that dissociation products were assumed to occupy the first vibrational state, following the calculations presented in the [Photochemistry Theory Chapter](url). This assumption may not fully reflect reality and could explain the excess translational energy observed in the products compared to the results reported by [M. Combi, 1996](url) and [M. Combi, Harris, & Smyth, 2004](url).
+One possible explanation for the remaining discrepancies is that dissociation products were assumed to occupy the first vibrational state, following the calculations presented in the [Photochemistry Theory Chapter](url). This assumption may not fully reflect reality and could explain the excess translational energy observed in the products compared to the results reported by [M. Combi, 1996](https://www.sciencedirect.com/science/article/pii/S0019103596901505) and [M. Combi, Harris, & Smyth, 2004](https://www.researchgate.net/publication/268274165_Gas_Dynamics_and_Kinetics_in_the_Cometary_Coma_Theory_and_Observations).
 
 ---
 
@@ -124,7 +124,7 @@ One possible explanation for the remaining discrepancies is that dissociation pr
 
 Table 3 illustrates the photolysis pathways for water and provides values of exothermic photoproduct velocities derived from the literature. 
 
-#### Table 3: OH photodestruction pathways and product exothermic velocities from [van Dishoeck, 1984](url)
+#### Table 3: OH photodestruction pathways and product exothermic velocities from [van Dishoeck, 1984](https://ui.adsabs.harvard.edu/abs/1984ApJ...277..576V/abstract)
 
 | Solar UV Wavelength Range | OH Predissociation State | Photodestruction Products | Product Velocities (H) [km/s] | Product Velocities (O) [km/s] |
 |----------------------------|---------------------------|----------------------------|--------------------------------------------|--------------------------------------------|
@@ -137,7 +137,7 @@ Table 3 illustrates the photolysis pathways for water and provides values of exo
 | <1200 Å                   | D²Σ                       | O(³P) + H                  | 22.0                                       | 1.4                                        |
 | <958 Å                    | Any                       | OH⁺ + e⁻                  | –                                          | –                                          |
 
-Figure 6 compares simulation results to the widely accepted reference by [van Dishoeck, 1984](url), and previous results from [Gómez de Olea B., 2025](url).
+Figure 6 compares simulation results to the widely accepted reference by [van Dishoeck, 1984](https://ui.adsabs.harvard.edu/abs/1984ApJ...277..576V/abstract), and previous results from [Gómez de Olea B., 2025](https://mediatum.ub.tum.de/node?id=1784196).
 
 <p align="center">
 <img width="1100" alt="OH" src="https://github.com/user-attachments/assets/599f6a54-0a51-4c6e-bb22-200338f44097" />
@@ -145,9 +145,9 @@ Figure 6 compares simulation results to the widely accepted reference by [van Di
 
 <p align="center"><b>Figure 6:</b> Product exothermic velocities for photodissociation of hydroxyl.</p>
 
-In general, the introduction of vibro-rotational energies, and especially the treatment of predissociative states, which applies to all hydroxyl photodissociation pathways, has brought the model results significantly closer to those reported by [van Dishoeck, 1984](url) compared to [Gómez de Olea B., 2025](url). Some discrepancies remain, which may be due to the fact that the predissociated states are not exactly in the vibro-rotational level assumed ($\nu'=0$), unless explicitly stated otherwise.
+In general, the introduction of vibro-rotational energies, and especially the treatment of predissociative states, which applies to all hydroxyl photodissociation pathways, has brought the model results significantly closer to those reported by [van Dishoeck, 1984](https://ui.adsabs.harvard.edu/abs/1984ApJ...277..576V/abstract) compared to [Gómez de Olea B., 2025](https://mediatum.ub.tum.de/node?id=1784196). Some discrepancies remain, which may be due to the fact that the predissociated states are not exactly in the vibro-rotational level assumed ($\nu'=0$), unless explicitly stated otherwise.
 
-Additionally, since predissociation theoretically (and numerically) becomes unstable for high vibrational states, the mechanism at 2450 Å, involving predissociated OH in the A²Σ⁺ ($\nu'=3$) state, has been treated energetically as the ground state (X²Π) to avoid numerical complications. Despite this approximation, the results still show good agreement with those of [van Dishoeck, 1984](url).
+Additionally, since predissociation theoretically (and numerically) becomes unstable for high vibrational states, the mechanism at 2450 Å, involving predissociated OH in the A²Σ⁺ ($\nu'=3$) state, has been treated energetically as the ground state (X²Π) to avoid numerical complications. Despite this approximation, the results still show good agreement with those of [van Dishoeck, 1984](https://ui.adsabs.harvard.edu/abs/1984ApJ...277..576V/abstract).
 
 ---
 
@@ -155,7 +155,7 @@ Additionally, since predissociation theoretically (and numerically) becomes unst
 
 Table 4 illustrates the photolysis pathways for \ce{H2} and provides values of exothermic photoproduct velocities and photodestruction rates derived from the literature.
 
-#### Table 4: $H_2$ photodestruction pathways and product exothermic velocities from [Huebner, 1992](url).
+#### Table 4: $H_2$ photodestruction pathways and product exothermic velocities from [Huebner, 1992](https://www.researchgate.net/publication/234519282_Solar_Photo_Rates_for_Planetary_Atmospheres_and_Atmospheric_Pollutants).
 
 | Photodestruction products           | Product Exothermic Velocities (km/s) in Literature |
 |-------------------------------------|----------------------------------------------------|
@@ -165,7 +165,7 @@ Table 4 illustrates the photolysis pathways for \ce{H2} and provides values of e
 | $H+H^++e^-$                         | –                                                  |
 
 
-Figure 7 compares simulation results to the only existing reference found in the literature [Huebner, 1992](url). 
+Figure 7 compares simulation results to the only existing reference found in the literature [Huebner, 1992](https://www.researchgate.net/publication/234519282_Solar_Photo_Rates_for_Planetary_Atmospheres_and_Atmospheric_Pollutants). 
 
 <p align="center">
 <img width="500" alt="H2" src="https://github.com/user-attachments/assets/33811a66-83e8-4a5e-93b2-717070972c02" />
@@ -173,21 +173,37 @@ Figure 7 compares simulation results to the only existing reference found in the
 
 <p align="center"><b>Figure 6:</b> Product exothermic velocities for photodissociation of molecular hydrogen.</p>
 
-The agreement between [Huebner, 1992](url) and [Gómez de Olea B., 2025](url) was already excellent, and has been furtehr improved by the addition of vibro-rotational energy contributions for `EXOSPHID`.
+The agreement between [Huebner, 1992](https://www.researchgate.net/publication/234519282_Solar_Photo_Rates_for_Planetary_Atmospheres_and_Atmospheric_Pollutants) and [Gómez de Olea B., 2025](https://mediatum.ub.tum.de/node?id=1784196) was already excellent, and has been furtehr improved by the addition of vibro-rotational energy contributions for `EXOSPHID`.
 
 
 ## 📚 References **to Complete**
 
-1. Gómez de Olea B., 2025 — [insert full reference here]  
-2. M.C. Festou, 1981 — [insert full reference here]  
-3. Crovisier, 1989 — [insert full reference here]  
-4. M.R. Combi, 1996 — [insert full reference here]  
-5. M. Combi, Harris, & Smyth, 2004 — [insert full reference here]  
-6. Tenishev, M. Combi, & Davidsson, 2008 — [insert full reference here]  
-7. Slanger & Black, 1982 — [insert full reference here]  
-8. van Dishoeck, 1984 — [insert full reference here]  
-9. Huebner et al., 1992 — [insert full reference here]  
-10. Huebner & Mukherjee, 2015 — [insert full reference here]  
-11. Yoshino et al., 1994 — [insert full reference here]  
-12. Makarov et al., 2004 — [insert full reference here]  
-13. Photochemistry Theory Chapter — [insert full reference here]  
+- **Gómez de Olea Ballester, C.** (2025). *Photolysis of Lunar Water in the Exosphere and on the Surface*. Master’s Thesis, Technische Universität München, 65 pp.  
+[URL](https://mediatum.ub.tum.de/node?id=1784196)
+
+- **Festou, M. C.** (1981). The density distribution of neutral compounds in cometary atmospheres. I – Models and equations; II – Production rates and lifetimes of OH radicals. *Astronomy & Astrophysics*, 95, 69–79; 96, 52–57.  
+[URL](https://ui.adsabs.harvard.edu/abs/1981A&A....95...69F/abstract)
+
+- **Crovisier, J.** (1989). The photodissociation of water in cometary atmospheres. *Astronomy & Astrophysics*, 213, 459–464.  
+[URL](https://ui.adsabs.harvard.edu/abs/1989A%26A...213..459C/abstract)
+
+- **Combi, M. R.** (1996). Time‐dependent gas kinetics in tenuous planetary atmospheres: the cometary coma. *Icarus*, 123, 207–226.  
+[URL](https://www.sciencedirect.com/science/article/pii/S0019103596901505)
+
+- **Combi, M. R., Harris, W. M., & Smyth, W. H.** (2004). Monte Carlo particle‐trajectory models for neutral cometary gases. *Astrophysical Journal*, 327, 1026–1043.  
+[URL](https://www.researchgate.net/publication/268274165_Gas_Dynamics_and_Kinetics_in_the_Cometary_Coma_Theory_and_Observations)
+
+- **Tenishev, V., Combi, M. R., & Davidsson, B. J. R.** (2008). A global kinetic model for cometary comae: The evolution of the coma of the Rosetta target comet Churyumov–Gerasimenko. *Astrophysical Journal*, 685, 659–677.  
+[URL](https://ui.adsabs.harvard.edu/abs/2008ApJ...685..659T/abstract)
+
+- **Slanger, T. G., & Black, G. (1982).** Photodissociation of molecules and upper‐atmosphere emissions: A review. *Annual Review of Physical Chemistry*, 33, 323–357.  
+[URL](https://pubs.aip.org/aip/jcp/article-abstract/77/5/2432/771490/Photodissociative-channels-at-1216-A-for-H2O-NH3?redirectedFrom=fulltext)
+
+- **van Dishoeck, E. F.** (1984). Photodissociation and photoionization of molecules in astrophysical environments. *Proceedings of the Royal Society A*, 392, 47–66.  
+[URL](https://ui.adsabs.harvard.edu/abs/1984ApJ...277..576V/abstract)
+
+- **Huebner, W. F., Keady, J. J., & Lyon, S. P.** (1992). Solar photo rates for planetary atmospheres and atmospheric pollutants. *Astrophysics and Space Science*, 195, 1–294.  
+[DOI](https://doi.org/10.1007/BF00644558) | [URL](https://www.researchgate.net/publication/234519282_Solar_Photo_Rates_for_Planetary_Atmospheres_and_Atmospheric_Pollutants)
+
+- **Huebner, W., & Mukherjee, J.** (2015). Photoionization and photodissociation rates in solar and blackbody radiation fields. *Planetary and Space Science*, 106, 11–45.  
+[DOI](https://doi.org/10.1016/J.PSS.2014.11.022) | [URL](https://www.sciencedirect.com/science/article/pii/S003206331400381X)
