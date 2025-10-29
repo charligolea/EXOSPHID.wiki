@@ -150,7 +150,7 @@ Its overall logic is summarized in the flowchart below, which outlines the simul
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/478e51b1-b811-414b-9269-7740d58232b2" alt="EXOSPHID_photoreaction" width="700">
+<img width="700" alt="SECONDARY FLOWCHART" src="https://github.com/user-attachments/assets/721a7b30-2240-4c82-be49-5e94fb3965a2" />
 </p>
 <p align="center"><b>Figure 3:</b> Flowchart for the computation of photodestruction product dynamics.</p>
 
