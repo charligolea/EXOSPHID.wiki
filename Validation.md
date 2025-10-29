@@ -44,9 +44,25 @@ This section compiles available data on the exothermic velocities of the photopr
 
 #### Table 2 — Water photodestruction pathways and product exothermic velocities from existing publications (from [Gómez de Olea B., 2025](https://mediatum.ub.tum.de/node?id=1784196))
 
-<p align="center">
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/20e72cd4-7b7c-493b-81fe-851e672ec32b" />
-</p>
+| Water Loss Process | Solar UV Wavelength Range | Reaction Products | Product Exothermic Velocities (H, km/s) | Product Exothermic Velocities (OH/O, km/s) |
+|:-----------------:|:-----------------------:|:----------------:|:--------------------------------------:|:-----------------------------------------:|
+| **Photodissociation** | 1357 – 1860 Å <br> 6.66 eV < hν < 9.14 eV | H + OH (X²Π) | 20.00¹ <br> 18.50² <br> 17.50³ | 1.15¹ <br> 1.09² <br> 1.05³ |
+| | | H₂ + O(¹D) | 12.00³ <br> <13.70⁴ | 1.50³ <br> 1.71⁴ |
+| | 1216 Å <br> Lyman-α, hν = 10.20 eV | H + OH (X²Π) | 30.00¹ <br> 28.70⁵ | 1.80¹ <br> 1.70 |
+| | | H₂ + O(¹D) | 5.00¹ <br> 0–17.0³ | 0.30¹ <br> 0–1.00³ |
+| | | H + OH (X²Σ) | <15.00¹ <br> 12.00³ | <1.80¹ <br> 1.50³ |
+| | | 2H + O(³P) | 14.00¹ <br> <7.40⁶ <br> 4.00–6.00³ | 1.60¹ <br> <0.87⁶ <br> 0.25–0.38³ |
+| | 984 – 1357 Å <br> Except Lyman-α, 9.14 eV < hν < 12.60 eV | H + OH (X²Π) | 25.00–35.00¹ <br> <37.00–27.00⁴ <br> 28.60⁵ | 1.20–2.00¹ <br> <2.20–1.60⁴ <br> 1.50⁵ |
+| | | H₂ + O(¹D) | 5.00³ <br> <25.00–0⁴ | 0.30³ <br> <1.50–0⁴ |
+| | | H + OH (X²Σ) | 12.00³ <br> <22.00–14.00⁴ | 1.50³ <br> <2.70–1.70⁴ |
+| | | 2H + O(³P) | <5.00³ <br> <17.00–0.00⁴ | <0.30³ <br> <2.00–0.00⁴ |
+| **Photoionisation** | 684 – 984 Å <br> 12.60 eV < hν < 18.11 eV | H₂O⁺ + e⁻ | – | – |
+| | 662 – 684 Å <br> 18.11 eV < hν < 18.72 eV | H₂O⁺ + e⁻ | – | – |
+| | | H + OH⁺ + e⁻ | – | – |
+| | <662 Å <br> hν > 18.72 eV | H₂O⁺ + e⁻ | – | – |
+| | | H + OH⁺ + e⁻ | – | – |
+| | | H₂ + O⁺ + e⁻ | – | – |
+| | | H⁺ + OH + e⁻ | – | – |
 
 * [[1]](https://ui.adsabs.harvard.edu/abs/1981A&A....95...69F/abstract): M.C. Festou (1981)
 * [[2]](https://ui.adsabs.harvard.edu/abs/1989A%26A...213..459C/abstract): Crovisier (1989)
