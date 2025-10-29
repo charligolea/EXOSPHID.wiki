@@ -566,53 +566,53 @@ These formulations follow the approach described by [W. Huebner & Mukherjee, 201
 
 ## 📖 References
 
-- Gómez de Olea Ballester, C. (2025). *Photolysis of Lunar Water in the Exosphere and on the Surface*. Master’s Thesis, Technische Universität München, 65 pp.
+- **Gómez de Olea Ballester, C.** (2025). *Photolysis of Lunar Water in the Exosphere and on the Surface*. Master’s Thesis, Technische Universität München, 65 pp.
   [URL](https://mediatum.ub.tum.de/node?id=1784196)
 
-- Richardson, J. D., Wang, C., & Paularena, K. I. (2001). The solar wind: from solar minimum to solar maximum. *Advances in Space Research*, 27(3), 471–479.  
+- **Richardson, J. D., Wang, C., & Paularena, K. I.** (2001). The solar wind: from solar minimum to solar maximum. *Advances in Space Research*, 27(3), 471–479.  
   [DOI](https://doi.org/10.1016/S0273-1177(01)00074-6) | [URL](https://www.sciencedirect.com/science/article/pii/S0273117701000746)
 
-- Huebner, W., & Mukherjee, J. (2015). Photoionization and photodissociation rates in solar and blackbody radiation fields. *Planetary and Space Science*, 106, 11–45.  
+- **Huebner, W., & Mukherjee, J.** (2015). Photoionization and photodissociation rates in solar and blackbody radiation fields. *Planetary and Space Science*, 106, 11–45.  
   [DOI](https://doi.org/10.1016/J.PSS.2014.11.022) | [URL](https://www.sciencedirect.com/science/article/pii/S003206331400381X)
 
-- Budzien, S. A., Festou, M. C., & Feldman, P. D. (1994). Solar Flux Variability and the Lifetimes of Cometary H₂O and OH. *Icarus*.  
+- **Budzien, S. A., Festou, M. C., & Feldman, P. D.** (1994). Solar Flux Variability and the Lifetimes of Cometary H₂O and OH. *Icarus*.  
   [DOI](https://doi.org/10.1006/icar.1994.1014) | [URL](https://www.sciencedirect.com/science/article/pii/S0019103584710141)
 
-- Huebner, W. F., Keady, J. J., & Lyon, S. P. (1992). Solar Photo Rates for Planetary Atmospheres and Atmospheric Pollutants. *Astrophysics and Space Science*, 195, 1–294.  
+- **Huebner, W. F., Keady, J. J., & Lyon, S. P.** (1992). Solar Photo Rates for Planetary Atmospheres and Atmospheric Pollutants. *Astrophysics and Space Science*, 195, 1–294.  
   [DOI](https://doi.org/10.1007/BF00644558) | [URL](https://www.researchgate.net/publication/234519282_Solar_Photo_Rates_for_Planetary_Atmospheres_and_Atmospheric_Pollutants)
 
-- Rottman, G. J. (1998). Observations of the Sun at Ultraviolet Wavelengths: 1 TO 400 NM. In J. C. Hall (Ed.), *Solar Analogs: Characteristics and Optimum Candidates* (p. 31).
+- **Rottman, G. J.** (1998). Observations of the Sun at Ultraviolet Wavelengths: 1 TO 400 NM. In J. C. Hall (Ed.), *Solar Analogs: Characteristics and Optimum Candidates* (p. 31).
   [URL](http://www2.lowell.edu/users/jch/workshop/gjr/gjr.html)
 
-- Rohatgi-Mukherjee, K. K. (1978). *Fundamentals of Photochemistry*. New Age International. ISBN: 9780852265667
+- **Rohatgi-Mukherjee, K. K.** (1978). *Fundamentals of Photochemistry*. New Age International. ISBN: 9780852265667
   [URL](http://www.nupeg.ufrn.br/downloads/fotoquimica/fundamentals_photochemistry.pdf)
 
-- Heays, A., Bosman, A., & van Dishoeck, E. (2017). Photodissociation and photoionisation of atoms and molecules of astrophysical interest. *Astronomy & Astrophysics*, 602.  
+- **Heays, A., Bosman, A., & van Dishoeck, E.** (2017). Photodissociation and photoionisation of atoms and molecules of astrophysical interest. *Astronomy & Astrophysics*, 602.  
   [DOI](https://doi.org/10.1051/0004-6361/201628742) | [URL](https://www.aanda.org/articles/aa/abs/2017/06/aa28742-16/aa28742-16.html)
 
-- Wu, C. Y. R., & Chen, F. Z. (1993). Velocity distributions of hydrogen atoms and hydroxyl radicals produced through solar photodissociation of water. *Journal of Geophysical Research*, 98(E4), 7415–7435.  
+- **Wu, C. Y. R., & Chen, F. Z.** (1993). Velocity distributions of hydrogen atoms and hydroxyl radicals produced through solar photodissociation of water. *Journal of Geophysical Research*, 98(E4), 7415–7435.  
   [DOI](https://doi.org/10.1029/92JE03016) | 
 
-- Crovisier, J. (1989). The photodissociation of water in cometary atmospheres. *Astronomy & Astrophysics*, 213, 459–464.
+- **Crovisier, J.** (1989). The photodissociation of water in cometary atmospheres. *Astronomy & Astrophysics*, 213, 459–464.
   [URL](https://ui.adsabs.harvard.edu/abs/1989A%26A...213..459C/abstract)
 
-- Mortimer, R. G. (2008). Chapter 22. In *Physical Chemistry* (3rd ed.). Elsevier Academic Press.
+- **Mortimer, R. G.** (2008). Chapter 22. In *Physical Chemistry* (3rd ed.). Elsevier Academic Press.
   [URL](https://cetiquimica2.wordpress.com/wp-content/uploads/2015/02/phy51k4l_k3m15try_m0rt1m3r.pdf)
 
-- Molski, M., & Konarski, J. (1992). Expansion of the Rotational Energy of Diatomic Molecules into a Continued Fraction. *Acta Physica Polonica A*, 81(4–5), 495–501.
+- **Molski, M., & Konarski, J.** (1992). Expansion of the Rotational Energy of Diatomic Molecules into a Continued Fraction. *Acta Physica Polonica A*, 81(4–5), 495–501.
   [URL](https://www.researchgate.net/publication/270394881_Expansion_of_the_Rotational_Energy_of_Diatomic_Molecules_into_a_Continued_Fraction)
 
-- Angelova, M. N., Dobrev, V. K., & Frank, A. (2004). Revisiting the quantum group symmetry of diatomic molecules. *The European Physical Journal D*, 31(1), 27–37.  
+- **Angelova, M. N., Dobrev, V. K., & Frank, A.** (2004). Revisiting the quantum group symmetry of diatomic molecules. *The European Physical Journal D*, 31(1), 27–37.  
   [DOI](https://doi.org/10.1140/epjd/e2004-00111-6) | [URL](https://arxiv.org/abs/cond-mat/0312326)
 
-- Barber, R. J., Tennyson, J., Harris, G. J., & Tolchenov, R. N. (2006). A high-accuracy computed water line list. *Monthly Notices of the Royal Astronomical Society*, 368(3), 1087–1094.  
+- **Barber, R. J., Tennyson, J., Harris, G. J., & Tolchenov, R. N.** (2006). A high-accuracy computed water line list. *Monthly Notices of the Royal Astronomical Society*, 368(3), 1087–1094.  
   [DOI](https://doi.org/10.1111/j.1365-2966.2006.10184.x) | [URL](https://arxiv.org/abs/astro-ph/0601236)
 
-- Herzberg, G. (1945). *Molecular Spectra and Molecular Structure. Vol. 2: Infrared and Raman Spectra of Polyatomic Molecules*. Van Nostrand Reinhold.
+- **Herzberg, G.** (1945). *Molecular Spectra and Molecular Structure. Vol. 2: Infrared and Raman Spectra of Polyatomic Molecules*. Van Nostrand Reinhold.
   [URL](https://archive.org/details/in.ernet.dli.2015.177114/page/n1/mode/2up)
 
-- Shimanouchi, T. (1972). *Tables of Molecular Vibrational Frequencies, Consolidated Volume I*. National Standard Reference Data Series (NSRDS), No. 39. U.S. Department of Commerce, National Bureau of Standards, National Institute of Standards and Technology (NIST), Washington, D.C.  
+- **Shimanouchi, T.** (1972). *Tables of Molecular Vibrational Frequencies, Consolidated Volume I*. National Standard Reference Data Series (NSRDS), No. 39. U.S. Department of Commerce, National Bureau of Standards, National Institute of Standards and Technology (NIST), Washington, D.C.  
   [URL](https://apps.dtic.mil/sti/citations/ADD095224)
 
-- Technische Universität Braunschweig. (n.d.). *Dissociation and Predissociation*. Retrieved October 6, 2025, [URL](http://www.pci.tu-bs.de/aggericke/PC4e/Kap_III/Praediss.htm) — Auf diesem Webangebot gilt die Datenschutzerklärung der TU Braunschweig mit Ausnahme der Abschnitte VI, VII und VIII.
+- **Technische Universität Braunschweig. (n.d.).** *Dissociation and Predissociation*. Retrieved October 6, 2025, [URL](http://www.pci.tu-bs.de/aggericke/PC4e/Kap_III/Praediss.htm) — Auf diesem Webangebot gilt die Datenschutzerklärung der TU Braunschweig mit Ausnahme der Abschnitte VI, VII und VIII.
 
