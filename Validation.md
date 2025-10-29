@@ -17,7 +17,7 @@ where $k_B$ is Boltzmann’s constant, $T$ is the surface temperature, and $m$ i
 A comparative analysis was carried out by computing the thermal velocities for the `EXOSPHID` species across a representative range of lunar surface temperatures (50–400 K). 
 
 <p align="center">
-<img width="600" alt="thermal_velocities" src="https://github.com/user-attachments/assets/9d173103-8dd0-47f6-8bd6-8a95658c46df" />
+<img width="600" alt="thermal_velocities" src="https://github.com/user-attachments/assets/f2fb84f4-acbc-40f6-bae3-5bda8afc09f9" />
 </p>
 
 <p align="center"><b>Figure 1:</b> Thermal velocity of <b>EXOSPHID</b> species. </p>
