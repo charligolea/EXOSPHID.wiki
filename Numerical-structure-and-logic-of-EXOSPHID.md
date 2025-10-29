@@ -134,17 +134,25 @@ If a species has *n* pathways, each array will contain *n* elements, where the *
 The main implementation for `EXOSPHID` is encapsulated in the **Julia** module `ExosPhID`.  
 Its overall logic is summarized in the flowchart below, which outlines the simulation workflow from initial conditions to the final outputs.  
 
-- **Figure 1**: Flowchart for simulating the photodestruction of a single parent species.  
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/9ba18c23-4dd7-4470-9694-806da5fb6742" alt="EXOSPHID_flowchart" width="700">
+<img width="700" alt="Legend" src="https://github.com/user-attachments/assets/506ebcba-6749-4dec-80a8-a7c3c74ec8a4" />
 </p>
+<p align="center"><b>Figure 1:</b> Flowchart Legend. </p>
 
-- **Figure 2**: Flowchart for simulating photon–species interaction dynamics.  
+
+
+<p align="center">
+<img width="700" alt="Final_Flowchart" src="https://github.com/user-attachments/assets/174dcbe8-1bf9-4330-a6cd-1b30d82e10b5" />
+</p>
+<p align="center"><b>Figure 2:</b>General flowchart for EXOSPHID. </p>
+
+
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/478e51b1-b811-414b-9269-7740d58232b2" alt="EXOSPHID_photoreaction" width="700">
 </p>
+<p align="center"><b>Figure 3:</b> Flowchart for the computation of photodestruction product dynamics.</p>
 
 ---
 
