@@ -192,7 +192,7 @@ Figure 7 compares simulation results to the only existing reference found in the
 The agreement between [Huebner, 1992](https://www.researchgate.net/publication/234519282_Solar_Photo_Rates_for_Planetary_Atmospheres_and_Atmospheric_Pollutants) and [Gómez de Olea B., 2025](https://mediatum.ub.tum.de/node?id=1784196) was already excellent, and has been furtehr improved by the addition of vibro-rotational energy contributions for `EXOSPHID`.
 
 
-## 📚 References **to Complete**
+## 📚 References
 
 - **Gómez de Olea Ballester, C.** (2025). *Photolysis of Lunar Water in the Exosphere and on the Surface*. Master’s Thesis, Technische Universität München, 65 pp.  
 [URL](https://mediatum.ub.tum.de/node?id=1784196)
