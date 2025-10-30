@@ -1,6 +1,17 @@
+<table>
+<tr>
+<td style="vertical-align: top; padding-right: 60px;">
+
 # Validation
 
 The objective of this chapter is to show how the product exothermic velocities of photodestruction products predicted by **`EXOSPHID`** compare to previously reported values in the literature.
+
+</td>
+<td style="vertical-align: top;">
+<img width="600" alt="validation" src="https://github.com/user-attachments/assets/383ddf90-aa02-462a-af98-05f5b7dd2ef1" />
+</td>
+</tr> 
+</table>
 
 ## 1. Assumptions for Validation Tests
 
