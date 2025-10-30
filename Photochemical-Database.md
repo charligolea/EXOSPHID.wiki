@@ -1,6 +1,17 @@
+<table>
+<tr>
+<td style="vertical-align: top; padding-right: 60px;">
+
 # Photochemical Database
 
 `EXOSPHID` provides a modular framework to study photochemical loss pathways of neutral and ionic species in surface-bounded exospheres of airless bodies. Any chemical species may be added by following the methodology described in the [`methods/`](https://github.com/charligolea/EXOSPHID/tree/main/methods) subfolder. The script also describes how to obtain and include solar fluxes, cross-sectional data, and photodestruction rates for a given species.
+
+</td>
+<td style="vertical-align: top;">
+<img width="600" alt="Photochemical Database" src="https://github.com/user-attachments/assets/32eaefb4-1ac4-4895-89de-236e25c25511" />
+</td>
+</tr> 
+</table>
 
 Currently, `EXOSPHID` features a built-in database containing information on photodestruction mechanisms for 9 atomic and molecular species ($\mathrm{H_2O}$, $\mathrm{OH}$, $\mathrm{H_2}$, $\mathrm{H}$, $\mathrm{H^-}$, $\mathrm{HO_2}$, $\mathrm{H_2O_2}$, $\mathrm{He}$, $\mathrm{Ne}$), drawing from a range of disciplines including classical photochemistry, atmospheric and cometary space photochemistry, and recent studies on the exospheric and surface-bound water cycle processes on the Moon.  
 
@@ -38,6 +49,8 @@ Note that the photoionisation pathways shown in Figures 1 and 2 are adapted from
 
 Table 1.1, and figures 1.3 and 1.4 present a comparison of photodestruction rates for water compiled from the literature alongside the rates used for `EXOSPHID`, which were calculated from the photon fluxes in photons per second presented in [Huebner, Keady, & Lion, 1992](https://ui.adsabs.harvard.edu/abs/1992Ap%26SS.195....). Individual reaction rates are derived by applying the branching ratios observed in the simulation.
 
+<div align="center">
+
 **Table 1.1**: Photodestruction rates (10⁻⁶ s⁻¹) of H₂O under quiet and active Sun conditions
 
 | Source                  | H + OH | H₂ + O | H + H + O | Ionisation | Total |
@@ -54,6 +67,7 @@ Table 1.1, and figures 1.3 and 1.4 present a comparison of photodestruction rate
 | Combi & Budzien 2004   |  10.91  |   0.77 |   0.86    |    1.57    | 14.11 |
 | Huebner 2015           |  17.60  |   1.48 |   1.91    |    1.04    | 22.03 |
 
+</div>
 
 The evolution of photodestruction rate estimations over time is evident when reviewing key historical references. The early predictions by [W. F. Huebner & Carpenter, 1979](https://ui.adsabs.harvard.edu/abs/1979STIN...8024243H/abstract) underestimated the total photodestruction rate and overestimated the contribution from the $H_2 + O$ channel, largely because the pathway for double dissociation into $O + H + H$ was not yet known. Similarly, [Crovisier, 1989](https://ui.adsabs.harvard.edu/abs/1989A%26A...213..459C/abstract) overestimated the rate of the first dissociation channel into ground-state $OH$.
 
@@ -109,6 +123,8 @@ In contrast to the diversity of dissociation pathways, photoionisation of $OH$ o
 
 Table 2.1, and figures 2.3 and 2.4 present a compilation of photodestruction rates from the literature. The results used for `EXOSPHID` are taken from [Gómez de Olea Ballester, 2026](https://mediatum.ub.tum.de/node?id=1784196).
 
+<div align="center">
+
 **Table 2.1**: Photodestruction rates (10⁻⁶ s⁻¹) of OH under quiet and active Sun conditions
 
 | Source                   | H + O (³P) | H + O (¹D) | H + O (¹S) | Ionisation | Total |
@@ -125,6 +141,8 @@ Table 2.1, and figures 2.3 and 2.4 present a compilation of photodestruction rat
 | Budzien et al. 1994     |     7.18   |     0.96   |     0.08   |   0.47     |   -    |
 | Huebner 2015 (theo)     |     7.17   |     1.51   |    0.164   |   0.652    |  9.50  |
 | Huebner 2015 (exp)      |    13.70   |    17.60   |     2.11   |   0.643    | 34.14  |
+
+</div>
 
 In this case, it is important to distinguish between experimental measurements ([Huebner, Keady, & Lion, 1992](https://ui.adsabs.harvard.edu/abs/1992Ap%26SS.195....); [W. Huebner & Mukherjee, 2015](https://www.sciencedirect.com/science/article/pii/S003206331400381X)) and theoretical model results ([Budzien, Festou, & Feldman, 1994](https://www.sciencedirect.com/science/article/pii/S0019103584710141); [van Dishoeck & Dalgarno, 1984](https://www.sciencedirect.com/science/article/pii/0019103584901040); [W. Huebner & Mukherjee, 2015](https://www.sciencedirect.com/science/article/pii/S003206331400381X)). Theoretical models consistently predict significantly lower total photodestruction rates, up to three times lower under quiet Sun conditions and slightly less than that under active Sun conditions. Furthermore, these models tend to assign negligible weight to dissociation channels leading to excited oxygen states such as $O(^1S)$ and $O(^1D)$. For instance, [Budzien, Festou, & Feldman, 1994](https://www.sciencedirect.com/science/article/pii/S0019103584710141) does not account for all dissociation pathways and does not report a total destruction rate. Despite these limitations, both the experimental and theoretical datasets from [W. Huebner & Mukherjee, 2015](https://www.sciencedirect.com/science/article/pii/S003206331400381X) are widely referenced and serve as standard benchmarks.
 
