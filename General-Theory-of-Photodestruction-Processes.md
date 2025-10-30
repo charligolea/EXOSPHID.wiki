@@ -1,6 +1,18 @@
+<table>
+<tr>
+<td style="vertical-align: top; padding-right: 60px;">
+
 # General Theory of Photodestruction Processes
 
-This chapter delves into the primary photodestruction processes that govern the dynamics of photon-induced interactions in exospheres of airless solar system bodies, with a particular focus on the role of solar radiation. 
+This chapter delves into the primary photodestruction processes that govern the dynamics of photon-induced interactions in exospheres of airless solar system bodies, with a particular focus on the role of solar radiation.  
+
+</td>
+<td style="vertical-align: top;">
+<img width="600" alt="Photochemistry Theory" src="https://github.com/user-attachments/assets/dc31d1cb-424b-4a8f-9727-935cdf6fd7ba" />
+</td>
+</tr> 
+</table>
+
 
 ## 1. Solar Radiation
 
