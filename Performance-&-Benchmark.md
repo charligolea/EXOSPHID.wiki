@@ -34,7 +34,7 @@ photobenchmark(1e10, 0, "<SPECIES>")
 ```
 
 where:
-- **dt** = 1e10 s
+- **dt** = 1e10 s (this time window ensures a photoreaction is almost surely happening at all iterations, which gives the worst case numerically)
 - **solar_activity** = 0 (quiet Sun)
 - All `EXOSPHID`species are used as **parent_name**
 
@@ -54,3 +54,23 @@ where:
 | H₂O₂  | 6.138 … 2306 | 6.847 | 9.216 ± 45.173 | 17.70 ± 7.36 | 28.69 |46|
 
 <div>
+
+## Allocation Profiling: example for $H_2O$
+
+We ran **memory allocation profiling** for $H_2O$ photodestruction in EXOSPHID. Key observations:
+
+- **Main allocation hotspots**:
+  - `get_current_reaction` and `get_reaction_index` (photochemical database lookups)
+  - Temporary array operations (`push!`, `_growend!`)
+  - Julia compiler internals (`abstractinterpretation.jl`, `typeinfer.jl`) — expected for dynamic code
+
+- **Patterns**:
+  - Repeated small allocations occur when looping over photons and reactions
+  - Arrays for intermediate calculations are frequently created and destroyed
+
+- **Implications for performance**:
+  - Memory usage is generally predictable and not excessive
+  - Optimizations could include **pre-allocating arrays**, using **StaticArrays** for small fixed-size vectors, or reducing dynamic dispatch
+
+- **Conclusion**:
+  - The profiler confirms the code is **memory-efficient for typical use cases**, and allocations mainly reflect necessary computations rather than memory leaks
