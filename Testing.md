@@ -1,8 +1,19 @@
+<table>
+<tr>
+<td style="vertical-align: top; padding-right: 60px;">
+
 # `EXOSPHID` Testing 🧪
 
 `EXOSPHID` includes a comprehensive TESTING suite built using Julia’s built-in [`Test`](https://docs.julialang.org/en/v1/stdlib/Test/) package, which provides tools for writing and organizing unit tests and ensuring numerical and physical consistency across all modules.
 
 A total of **over 1.5 million individual tests** were executed to ensure correctness, type stability, and physical consistency throughout the `EXOSPHID` framework.
+
+</td>
+<td style="vertical-align: top;">
+<img width="600" alt="Testing" src="https://github.com/user-attachments/assets/0870017a-8a7b-486a-b3f2-084f498b465d" />
+</td>
+</tr> 
+</table>
 
 ---
 
