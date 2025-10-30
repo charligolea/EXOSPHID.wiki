@@ -30,7 +30,7 @@ For guidance on database construction and species implementation, refer to the [
 
 ---
 
-### ✅ Validation Checklist per `exosphid_species`
+### ✅ Validation Checklist for `exosphid_species`
 
 Each test verifies that:
 
@@ -80,4 +80,43 @@ Additional physical and numerical checks include:
 
 ---
 
-### 2. Solar Database Tests
+## 2. Solar Database Tests
+
+| Submodule | Passed | Total | Time |
+|------------|--------:|--------:|------:|
+| **TOTAL SOLAR DATABASE** | 253 | 253 | 6.1 s |
+| **solar_database.jl** | 73 | 73 | 0.3 s |
+| **solar_spectrum.jl** | 180 | 180 | 0.3 s |
+
+These tests focus on ensuring **consistency, completeness, and correctness** of the solar flux data and wavelength bins used throughout EXOSPHID.  
+For guidance on solar data structure and flux normalization, refer to the [Solar Database](https://github.com/charligolea/EXOSPHID/wiki/Solar-Database) wiki chapter.
+
+---
+
+### ✅ Validation Checklist for `solar_database.jl`
+
+Each test verifies that:
+
+- **Wavelength bins are correctly sorted** in ascending order.  
+- For every `exosphid_species`:
+  - Default **standard and normalized flux arrays** have the same size as the wavelength bins.  
+  - **Normalized fluxes** are correctly obtained by applying the `normalize_flux_distribution` function to standard fluxes.  
+- Fluxes are **non-negative** and the normalization preserves the total energy (sum = 1).
+
+---
+
+### 🧩 Functional Tests for `solar_spectrum.jl`
+
+Additional physical and numerical checks include:
+
+- **Custom wavelength ranges**  
+  → Ensures that if a wavelength range different from the default `1–95,000 Å` is provided:
+  - The **reduced energy and wavelength vectors** have consistent sizes.  
+  - Some tests may fail when the random bounds fall exactly between two consecutive bins, producing an array of size 0; in general execution, this is caught by an `@assert` statement.  
+
+- **Flux normalization**  
+  → Confirms that normalization is correctly applied in all cases, including custom ranges, with the **sum of normalized reduced fluxes equal to 1**.
+
+- **Solar spectrum integrity**  
+  → Validates that both standard and normalized spectra maintain their expected shapes, sizes, and relative distribution across all wavelength bins.
+
