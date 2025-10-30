@@ -120,3 +120,58 @@ Additional physical and numerical checks include:
 - **Solar spectrum integrity**  
   → Validates that both standard and normalized spectra maintain their expected shapes, sizes, and relative distribution across all wavelength bins.
 
+
+## 3. Photoreactions Tests
+
+Now we perform a large number of tests (10,000 each time) for all possible reactions, wavelength ranges, and all `exosphid_species`. For every possible reaction, we verify that:
+
+- `random_unit_tuple()` generates a **3D tuple** of the correct type, with **norm 1** and **random orientation**.  
+- **Photon momentum vector** has the correct magnitude and is a **3D array of the correct type**.  
+- **Excess energy** is correctly calculated (matches expected values).  
+- Excess energy is always **positive** or, in extreme cases, **0**.  
+- If excess energy is 0, **product velocities are 0**; if excess energy is non-zero, product velocities **cannot simultaneously be 0**.  
+- Product velocity outputs are provided in the **correct format and type**, both for **simple** and **multiple reaction logic**.
+
+| Submodule | Passed | Total | Time |
+|------------|--------:|--------:|------:|
+| **PHOTOREACTIONS** | 1,530,143 | 1,530,143 | 22.9 s |
+|  |  |  |  |
+| **SimplePhotodissociation.jl** | 1,140,112 | 1,140,112 | 17.1 s |
+| random_unit_tuple() | 3 | 3 | 0.5 s |
+| calculate_photon_momentum() | 2 | 2 | 0.0 s |
+| calculate_excess_energy_dissociation_dissociation() | 3 | 3 | 0.3 s |
+| Test Positive excess energy and velocities | 620,000 | 620,000 | 9.3 s |
+| simulate_photodissociation() output type | 520,000 | 520,000 | 6.0 s |
+| multiple_photodissociation() output type and length | 104 | 104 | 0.9 s |
+|  |  |  |  |
+| **SimplePhotoionisation.jl** | 390,031 | 390,031 | 5.3 s |
+| random_unit_tuple() | 3 | 3 | 0.0 s |
+| calculate_photon_momentum() | 2 | 2 | 0.0 s |
+| Test Positive excess energy and velocities | 260,000 | 260,000 | 3.9 s |
+| simulate_photoionisation() output type | 130,000 | 130,000 | 1.2 s |
+| multiple_photoionisation() output type and size | 26 | 26 | 0.2 s |
+
+---
+
+### 🧩 Functional Checks
+
+- **Random Unit Tuple Generation**  
+  → Validates that random vectors are properly normalized and have random orientation.  
+
+- **Photon Momentum Calculation**  
+  → Confirms correct magnitude and 3D structure.  
+
+- **Excess Energy Computation**  
+  → Ensures positivity and correct allocation to product velocities.  
+
+- **Product Velocities**  
+  → Checks type, format, and consistency for both **single** and **multiple photoreaction scenarios**.  
+  → Zero excess energy → velocities = 0.  
+  → Non-zero excess energy → velocities ≠ 0.  
+
+
+### ⚠️ Final Note
+
+The author has strived to cover as many **numerical and physical verifications** as possible with these tests.  
+However, **errors may still appear** in specific cases. If you encounter any issues, please **open an issue** on the repository or **contact the developer** directly. Your feedback helps improve `EXOSPHID`'s reliability and accuracy.
+
