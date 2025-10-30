@@ -4,15 +4,17 @@
 
 # Numerical structure and logic of `EXOSPHID`
 
-This chapter presents the numerical intricacies behind **`EXOSPHID`** (*EXOSpheric PhotoIonisation and photoDissociation*), developed to investigate the photodestruction dynamics of relevant species in exospheres of airless bodies. Implemented entirely in **Julia**, `EXOSPHID` adopts a particle-based approach that traces the trajectories and velocities of photoproducts resulting from solar photon interactions. The aim is to quantify the kinematic outcomes of different photodissociation and photoionisation pathways, leveraging fundamental physical principles such as energy and momentum conservation. By incorporating literature-derived databases of solar flux data and photochemical loss mechanisms, the simulation provides a computationally efficient tool to analyze species-specific behavior under variable solar conditions. 
+This chapter presents the numerical intricacies behind **`EXOSPHID`** (*EXOSpheric PhotoIonisation and photoDissociation*), developed to investigate the photodestruction dynamics of relevant species in exospheres of airless bodies. Implemented entirely in **Julia**, `EXOSPHID` adopts a particle-based approach that traces the trajectories and velocities of photoproducts resulting from solar photon interactions. 
 
 </td>
 <td style="vertical-align: top;">
-<img width="1750" alt="Structure" src="https://github.com/user-attachments/assets/89daeb57-c3ba-4871-95fc-452f74176636" />
+<img width="600" alt="Structure" src="https://github.com/user-attachments/assets/89daeb57-c3ba-4871-95fc-452f74176636" />
 
 </td>
 </tr> 
 </table>
+
+The aim is to quantify the kinematic outcomes of different photodissociation and photoionisation pathways, leveraging fundamental physical principles such as energy and momentum conservation. By incorporating literature-derived databases of solar flux data and photochemical loss mechanisms, the simulation provides a computationally efficient tool to analyze species-specific behavior under variable solar conditions.
 
 ---
 
