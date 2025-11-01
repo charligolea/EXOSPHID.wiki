@@ -209,7 +209,9 @@ While `EXOSPHID` was initially developed with the lunar environment in mind, its
 
 If the model were to be applied to another solar system body, such as Mercury (at roughly 0.4 AU), the standard solar flux — expressed in photons cm⁻² s⁻¹ — would differ in absolute magnitude but would scale proportionally across all wavelength bins. Since `EXOSPHID` relies on normalized flux distributions (i.e., relative probabilities), this change would not affect the underlying logic. However, the **photodestruction rates** themselves would indeed vary, as they depend directly on the solar flux intensity (see [General Photochemistry Theory](https://github.com/charligolea/EXOSPHID/wiki/General-Theory-of-Photodestruction-Processes) chapter). 
 
-To account for this effect, if the target body is not the Moon, we provide a `body` input parameter (e.g., `"Mercury"`, `"Ceres"`, etc.), which adjusts the photorates according to the inverse-square law relative to the body’s heliocentric distance.
+To account for this effect, if the target body is not the Moon, the user may provide a `dist_to_sun` input parameter, expressed in A.U. (e.g.,  0.387 for Mercury), which adjusts the photorates according to the inverse-square law relative to the body’s heliocentric distance.
+
+**NOTE:** The scaling of the photodestruction rates only considers the effect of the distance to the Sun on the solar flux. Photoabsorption cross-sections are assumed to be independent from temperature in `EXOSPHID`.
 
 
 ### 5.2. Energetic Assumptions & Energy Partitioning
