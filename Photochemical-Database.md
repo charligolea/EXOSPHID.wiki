@@ -260,6 +260,8 @@ The extremely low threshold energy of the first process make $H^-$ highly suscep
 
 Solar fluxes in photons per second, already including cross sectional dependency, were extracted from [Huebner, Keady, & Lion, 1992](https://ui.adsabs.harvard.edu/abs/1992Ap%26SS.195....). Photodestruction rates for $H^-$ are shown in Figure 5.1. Note that the effect of solar activity is negligeable in this case.
 
+These rates are extremely high, on the order of $10^1$ s $^{-1}$, meaning that $H^-$ is extremely short-lived and is almost instantly converted into atomic hydrogen ($H$). Note that the effect of solar activity is negligible in this case.
+
 <p align="center">
 <img width="600" alt="Hminusrates" src="https://github.com/user-attachments/assets/e0c65287-31b7-4fdc-9edd-8a14dc4e51b4" />
 </p>
@@ -271,7 +273,8 @@ Solar fluxes in photons per second, already including cross sectional dependency
 
 ## 6. Hydroperoxyl: $HO_2$
 
-$HO_2$ is a hydrogenated oxygen species relevant in planetary atmospheres and exospheres. It is a key intermediate in the oxidation of hydrogen and oxygen species. In exospheres, $HO_2$ could form through surface photochemistry involving water and oxygen species.  
+$HO_2$ is a hydrogenated oxygen species of relevance in planetary atmospheres and exospheres, serving as a key intermediate in the oxidation of hydrogen- and oxygen-bearing species. As one of the most abundant HOx radicals, the hydroperoxyl radical plays a crucial role as an oxidizing agent in Earth’s atmosphere, biological systems, and combustion environments [Masoumpour  & Mousavipour, S. H., 2019](https://www.tandfonline.com/doi/10.1080/00268976.2019.1583387)
+
 
 ### 6.1. Photodestruction mechanisms
 
@@ -300,7 +303,7 @@ Solar fluxes in photons per second, already including cross sectional dependency
 
 ## 7. Hydrogen peroxide: $H_2O_2$
 
-Hydrogen peroxide is another hydrogenated molecule that can form through radiolysis and surface chemical reactions. It could have importance in exospheric chemistry as a potential oxidant and water source.  
+Hydrogen peroxide ($H_2O_2$) serves as an important atmospheric oxidant, primarily produced through the recombination of hydroperoxyl radicals ($HO_2$) [Ye et al., 2025](https://acp.copernicus.org/articles/25/6991/2025/#:~:text=Hydrogen%20peroxide%20(H2O2)%20serves%20as%20a%20significant,and%20carbon%20monoxide%20(CO).). It has also been detected on Jovian moons, such as the polar regions of Ganymede [Samantha K. Trumbo et al., 2023](https://www.science.org/doi/10.1126/sciadv.adg3724). Its dissociation can lead to the production of free hydroxyl radicals ($OH$), which can recombine to form $HO_2$, which in turn can recombine to produce $H_2O_2$ again, establishing a cyclical oxidizing process.
 
 ### 7.1. Photodestruction mechanisms
 
@@ -417,4 +420,13 @@ Photodestruction rates were calculated with photoionisation cross-sectional data
 
 - **Marr, G.V. & West, J.B.** (1976). *Absolute Photoionization Cross-Section Tables for Helium, Neon, Argon and Krypton in the VUV Spectral Regions*. Atomic Data and Nuclear Data Tables, **18**, 497.  
   [DOI](https://doi.org/10.1016/0092-640X(76)90015-2) | [URL](https://ui.adsabs.harvard.edu/abs/1976ADNDT..18..497M)  
+
+- **Masoumpour, M. S., & Mousavipour, S. H.** (2019). *A theoretical study on the kinetics of multichannel Multiwell reaction of H2S(1A1) with HO2(2A′′).* Molecular Physics, 118(1). 
+  [DOI](https://doi.org/10.1080/00268976.2019.1583387) | [URL](https://www.tandfonline.com/doi/10.1080/00268976.2019.1583387) 
+
+- **Samantha K. Trumbo et al.** (2023). *Hydrogen peroxide at the poles of Ganymede*
+  [DOI](https://doi.org/10.1126/sciadv.adg3724) | [URL](https://www.science.org/doi/10.1126/sciadv.adg3724)
+
+- **Ye, C., Liu, P., Xue, C., Zhang, C., Ma, Z., Liu, C., Liu, J., Lu, K., Mu, Y., & Zhang, Y.** (2025). *Understanding summertime H₂O₂ chemistry in the North China Plain through observations and modeling studies.* Atmospheric Chemistry and Physics, 25(11), 6991–7010. 
+  [DOI](https://doi.org/10.5194/acp-25-6991-2025) | [URL](https://acp.copernicus.org/articles/25/6991/2025/#:~:text=Hydrogen%20peroxide%20(H2O2)%20serves%20as%20a%20significant,and%20carbon%20monoxide%20(CO).)
 
