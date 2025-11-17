@@ -198,6 +198,18 @@ $$
 
 where $k$ is the photodestruction rate of the species, a photon energy is selected based on the weighted/normalized solar fluxes stored in the [`solar_database.jl`](https://github.com/charligolea/EXOSPHID/tree/main/src/solar_database.jl) script (see [Photochemical Database](https://github.com/charligolea/EXOSPHID/wiki/Photochemical-Database) wiki chapter).  
 
+<p align="center">
+<img width="600" alt="PH_prob_quiet" src="https://github.com/user-attachments/assets/c08a8868-7199-4e48-9440-8e6c633224ea" />
+</p>
+<p align="center"><b>Figure 4:</b> Evolution of photodestruction probability with input $dt$ for `EXOSPHID` species (quiet Sun). </p>
+
+
+
+<p align="center">
+<img width="600" alt="PH_prob_active" src="https://github.com/user-attachments/assets/0fa95e35-ae66-4374-b04e-7a945c7b3b08" />
+</p>
+<p align="center"><b>Figure 5:</b> Evolution of photodestruction probability with input $dt$ for `EXOSPHID` species (active Sun). </p>
+
 Once a photon energy is sampled (and confirmed to exceed the dissociation threshold), the model selects a photodestruction reaction based on branching ratios from the photochemical database.  
 The final velocities of the photoproducts are then computed from **energy and momentum conservation**.
 
