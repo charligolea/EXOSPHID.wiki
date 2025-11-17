@@ -17,7 +17,19 @@ Currently, `EXOSPHID` features a built-in database containing information on pho
 
 The database, which may be found, updated and expanded in [`src/database/species/`](https://github.com/charligolea/EXOSPHID/tree/main/src/database/species/), includes details such as photodestruction pathways, branching ratios, photon absorption cross sections, solar flux distributions, reaction thresholds, and photodestruction rates. These rates are derived from literature and original thesis work.  
 
-For further references, [Gómez de Olea Ballester, 2026](https://mediatum.ub.tum.de/node?id=1784196) presents a chronological overview of representative literature in the field, reviewed and categorized by topic.
+<p align="center">
+<img width="600" alt="rates_overview" src="https://github.com/user-attachments/assets/8d81aa13-1591-432f-8204-8c899bb1c4f0" />
+</p>
+
+<p align="center"><b>Figure 0.1:</b> Overview of photodestruction rates for <b>EXOSPHID</b> species.
+
+<p align="center">
+<img width="600" alt="lifetimes_overview" src="https://github.com/user-attachments/assets/4b4d0c8e-8ca1-4e2b-8774-b5c300bccc4f" />
+</p>
+
+<p align="center"><b>Figure 0.2:</b> Overview of <b>EXOSPHID</b> species lifetimes.</p>
+
+For further references, [Gómez de Olea Ballester, 2025](https://mediatum.ub.tum.de/node?id=1784196) presents a chronological overview of representative literature in the field, reviewed and categorized by topic.
 
 ## 1. Water: $H_2O$
 
@@ -81,10 +93,10 @@ Furthermore, earlier simulations exhibited a higher-than-expected rate of ioniza
 <img width="600" alt="H2Oratesquiet" src="https://github.com/user-attachments/assets/9ebdb6d0-48ae-41e3-8156-e35cc139d193" />
 </p>
 
-<p align="center"><b>Figure 1.3:</b> Photodestruction rates for water (Quiet Sun)</p>
+<p align="center"><b>Figure 1.3:</b> Photodestruction rates for water (Quiet Sun)
 
 <p align="center">
-<img width="600" alt="H2ratesactive" src="https://github.com/user-attachments/assets/c78404be-83fb-441f-a384-26ef0ca96235" />
+<img width="600" alt="H2Oratesactive" src="https://github.com/user-attachments/assets/cf5a19ba-f1bc-4638-ad78-e7531b5411bb" />
 </p>
 
 <p align="center"><b>Figure 1.4:</b> Photodestruction rates for water (Active Sun)</p>
@@ -121,7 +133,7 @@ In contrast to the diversity of dissociation pathways, photoionisation of $OH$ o
 
 ### 2.2. Photodestruction rates
 
-Table 2.1, and figures 2.3 and 2.4 present a compilation of photodestruction rates from the literature. The results used for `EXOSPHID` are taken from [Gómez de Olea Ballester, 2026](https://mediatum.ub.tum.de/node?id=1784196).
+Table 2.1, and figures 2.3 and 2.4 present a compilation of photodestruction rates from the literature. The results used for `EXOSPHID` are taken from [Gómez de Olea Ballester, 2025](https://mediatum.ub.tum.de/node?id=1784196).
 
 <div align="center">
 
@@ -205,7 +217,7 @@ This discrepancy may suggest a coupling between these reaction channels that is 
 
 ## 4. Atomic Hydrogen: $H$
 
-Atomic hydrogen is the first of the new species incorporated to `EXOSPHID` which was not present in the iteration of the model featured in [Gómez de Olea Ballester, 2026](https://mediatum.ub.tum.de/node?id=1784196). It is the simplest and most abundant element in the universe. In the lunar exosphere, it can originate from photodissociation of water and hydroxyl species or from solar wind implantation. It is a critical species for understanding exospheric escape processes and surface-exosphere interactions.  
+Atomic hydrogen is the first of the new species incorporated to `EXOSPHID` which was not present in the iteration of the model featured in [Gómez de Olea Ballester, 2025](https://mediatum.ub.tum.de/node?id=1784196). It is the simplest and most abundant element in the universe. In the lunar exosphere, it can originate from photodissociation of water and hydroxyl species or from solar wind implantation. It is a critical species for understanding exospheric escape processes and surface-exosphere interactions.  
 
 ### 4.1. Photodestruction mechanisms
 
