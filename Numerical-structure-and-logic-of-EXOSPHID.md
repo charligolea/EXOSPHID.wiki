@@ -4,7 +4,9 @@
 
 # Numerical structure and logic of `EXOSPHID`
 
-This chapter presents the numerical intricacies behind **`EXOSPHID`** (*EXOSpheric PhotoIonisation and photoDissociation*), developed to investigate the photodestruction dynamics of relevant species in exospheres of airless bodies. Implemented entirely in **Julia**, `EXOSPHID` adopts a particle-based approach that traces the trajectories and velocities of photoproducts resulting from solar photon interactions. 
+This chapter presents the numerical intricacies behind **`EXOSPHID`** (*EXOSpheric PhotoIonisation and photoDissociation*), a **Julia** package developed to investigate the photodestruction dynamics of relevant species in exospheres of airless bodies. 
+
+`EXOSPHID` relies on an extensive database of photodestruction mechanisms for nine exospheric species, together with solar photon flux spectra, which enable it to accurately simulate the corresponding photodissociation and photoionisation processes. 
 
 </td>
 <td style="vertical-align: top;">
@@ -14,7 +16,7 @@ This chapter presents the numerical intricacies behind **`EXOSPHID`** (*EXOSpher
 </tr> 
 </table>
 
-The aim is to quantify the kinematic outcomes of different photodissociation and photoionisation pathways, leveraging fundamental physical principles such as energy and momentum conservation. By incorporating literature-derived databases of solar flux data and photochemical loss mechanisms, the simulation provides a computationally efficient tool to analyze species-specific behavior under variable solar conditions.
+Using a particle-based approach, `EXOSPHID` determines the velocities of the daughter species generated in these photon-induced interactions, leveraging fundamental physical principles such as energy and momentum conservation. By incorporating literature-derived databases of solar flux data and photochemical loss mechanisms, the simulation provides a computationally efficient tool to analyze species-specific behavior under variable solar conditions.
 
 ---
 
