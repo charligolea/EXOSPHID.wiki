@@ -28,7 +28,7 @@ where $k_B$ is Boltzmann’s constant, $T$ is the surface temperature, and $m$ i
 A comparative analysis was carried out by computing the thermal velocities for the `EXOSPHID` species across a representative range of lunar surface temperatures (50–400 K). 
 
 <p align="center">
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/2d431ef9-20cd-4fe4-a1ea-d90f7a092897" />
+<img width="600" alt="Thermal_vel_python" src="https://github.com/user-attachments/assets/c310b817-ae28-4733-b7f5-550a78a57691" />
 </p>
 
 <p align="center"><b>Figure 1:</b> Thermal velocity of <b>EXOSPHID</b> species. </p>
@@ -37,9 +37,9 @@ At **250 K**, the typical thermal velocities are approximately:
 
 #### Table 1 — Parent thermal velocities used for `EXOSPHID` tests
 
-| Species | H₂O   | OH    | H₂    | H     | H⁻    | HO₂   | H₂O₂  | He    | Ne    |
-|---------|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| $v_{\text{rms}}$ [m/s] | 590   | 605   | 1750  | 2500  | 2500  | 425   | 435   | 1250  | 560   |
+| Species                | H₂O   | OH    | H₂    | H     | H⁻    | HO₂   | H₂O₂  | He    | Ne    | Ar    |
+|------------------------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|
+| $v_{\text{rms}}$ [m/s] | 590   | 605   | 1750  | 2500  | 2500  | 425   | 435   | 1250  | 560   | 395   |
 
 ---
 
