@@ -6,7 +6,7 @@
 
 This chapter presents the numerical intricacies behind **`EXOSPHID`** (*EXOSpheric PhotoIonisation and photoDissociation*), a **Julia** package developed to investigate the photodestruction dynamics of relevant species in exospheres of airless bodies. 
 
-`EXOSPHID` relies on an extensive database of photodestruction mechanisms for nine exospheric species, together with solar photon flux spectra, which enable it to accurately simulate the corresponding photodissociation and photoionisation processes. 
+`EXOSPHID` relies on an extensive database of photodestruction mechanisms for 10 exospheric species, together with solar photon flux spectra, which enable it to accurately simulate the corresponding photodissociation and photoionisation processes. 
 
 </td>
 <td style="vertical-align: top;">
@@ -50,7 +50,7 @@ where $k$ is the photodestruction rate of the species.
 String variable containing the chemical formula of the parent species for which we want to simulate photolysis. So far, `EXOSPHID` accepts the following species, defined in the `exosphid_species` variable in [`photodatabase.jl`](https://github.com/charligolea/EXOSPHID/tree/main/src/database/photodatabase.jl):
 
 <p align="center">
-$H_2O$, $OH$, $H_2$, $H$, $H^-$, $HO_2$, $H_2O_2$, $He$, $Ne$
+$H_2O$, $OH$, $H_2$, $H$, $H^-$, $HO_2$, $H_2O_2$, $He$, $Ne$, $Ar$
 </p>
 
 ---
@@ -201,14 +201,14 @@ $$
 where $k$ is the photodestruction rate of the species, a photon energy is selected based on the weighted/normalized solar fluxes stored in the [`solar_database.jl`](https://github.com/charligolea/EXOSPHID/tree/main/src/solar_database.jl) script (see [Photochemical Database](https://github.com/charligolea/EXOSPHID/wiki/Photochemical-Database) wiki chapter).  
 
 <p align="center">
-<img width="600" alt="PH_prob_quiet" src="https://github.com/user-attachments/assets/c08a8868-7199-4e48-9440-8e6c633224ea" />
+<img width="600" alt="PH_prob_quiet" src="https://github.com/user-attachments/assets/5a8f3a5d-c107-4a5a-b5f0-8f0d7ea94442" />
 </p>
 <p align="center"><b>Figure 4:</b> Evolution of photodestruction probability with input $dt$ for `EXOSPHID` species (quiet Sun). </p>
 
 
 
 <p align="center">
-<img width="600" alt="PH_prob_active" src="https://github.com/user-attachments/assets/0fa95e35-ae66-4374-b04e-7a945c7b3b08" />
+<img width="600" alt="PH_prob_active" src="https://github.com/user-attachments/assets/d932bd55-b81e-499f-8af5-3703d58f2c5e" />
 </p>
 <p align="center"><b>Figure 5:</b> Evolution of photodestruction probability with input $dt$ for `EXOSPHID` species (active Sun). </p>
 
