@@ -13,18 +13,18 @@
 </tr> 
 </table>
 
-Currently, `EXOSPHID` features a built-in database containing information on photodestruction mechanisms for 9 atomic and molecular species ($\mathrm{H_2O}$, $\mathrm{OH}$, $\mathrm{H_2}$, $\mathrm{H}$, $\mathrm{H^-}$, $\mathrm{HO_2}$, $\mathrm{H_2O_2}$, $\mathrm{He}$, $\mathrm{Ne}$), drawing from a range of disciplines including classical photochemistry, atmospheric and cometary space photochemistry, and recent studies on the exospheric and surface-bound water cycle processes on the Moon.  
+Currently, `EXOSPHID` features a built-in database containing information on photodestruction mechanisms for 10 exospheric species ($\mathrm{H_2O}$, $\mathrm{OH}$, $\mathrm{H_2}$, $\mathrm{H}$, $\mathrm{H^-}$, $\mathrm{HO_2}$, $\mathrm{H_2O_2}$, $\mathrm{He}$, $\mathrm{Ne}$, $\mathrm{Ar}$), drawing from a range of disciplines including classical photochemistry, atmospheric and cometary space photochemistry, and recent studies on the exospheric and surface-bound water cycle processes on the Moon.  
 
 The database, which may be found, updated and expanded in [`src/database/species/`](https://github.com/charligolea/EXOSPHID/tree/main/src/database/species/), includes details such as photodestruction pathways, branching ratios, photon absorption cross sections, solar flux distributions, reaction thresholds, and photodestruction rates. These rates are derived from literature and original thesis work.  
 
 <p align="center">
-<img width="600" alt="rates_overview" src="https://github.com/user-attachments/assets/8d81aa13-1591-432f-8204-8c899bb1c4f0" />
+<img width="600" alt="rates_overview" src="https://github.com/user-attachments/assets/b0abfbff-d6f1-4c31-a08c-24d197e01f35" />
 </p>
 
 <p align="center"><b>Figure 0.1:</b> Overview of photodestruction rates for <b>EXOSPHID</b> species.
 
 <p align="center">
-<img width="600" alt="lifetimes_overview" src="https://github.com/user-attachments/assets/4b4d0c8e-8ca1-4e2b-8774-b5c300bccc4f" />
+<img width="600" alt="lifetimes_overview" src="https://github.com/user-attachments/assets/2b81e0e5-6174-4ff8-9134-6395cb1432c8" />
 </p>
 
 <p align="center"><b>Figure 0.2:</b> Overview of <b>EXOSPHID</b> species lifetimes.</p>
@@ -397,6 +397,32 @@ Photodestruction rates were calculated with photoionisation cross-sectional data
 
 <p align="center"><b>Figure 9.1:</b> Photodestruction rates for Neon</p>
 
+
+## 10. Argon: $Ar$
+
+Argon is yet another noble gas, and one of the main constituents of the lunar exosphere. 
+
+### 10.1. Photodestruction mechanisms
+
+Its photodestruction channel is direct photoionisation:
+
+$$
+Ar + h\nu \rightarrow Ar^+ + e^-
+$$
+
+with a threshold energy of 17.56 eV ($\lambda = 706.00 Å$) ([W. Huebner & Mukherjee, 2015](https://www.sciencedirect.com/science/article/pii/S003206331400381X)).  
+
+---
+
+### 10.2. Photodestruction rates
+
+Photoionisation cross-sectional data from [Marr & West, 1976](https://www.sciencedirect.com/science/article/pii/0092640X76900152) is available up until $703 Å$. Between 703 $Å$ and the threshold wavelength of 706 $Å$, absorption cross-sections were assumed to be constant. This may explain the tiny deviations in the photodestruction rates calculated for `EXOSPHID`. Cross-section dependent solar flux was extracted, as usual, from the database in [Huebner, Keady, & Lion, 1992](https://ui.adsabs.harvard.edu/abs/1992Ap%26SS.195....) and are shown in Figure 10.1.
+
+<p align="center">
+<img width="600" alt="Arrates" src="https://github.com/user-attachments/assets/f1b669bc-7319-4a17-9886-0328c0c701f0" />
+</p>
+
+<p align="center"><b>Figure 10.1:</b> Photodestruction rates for Argon</p>
 
 ## References
 
