@@ -19,22 +19,22 @@ A total of **over 1.5 million individual tests** were executed to ensure correct
 
 ### 🧭 General Test Summary
 
-| Module      | Passed | Total | Time  |
-|--------------|--------:|--------:|-------:|
-| **EXOSPHID** | 1,530,839 | 1,530,839 | 38.7 s |
+| Module       | Passed    | Total     | Time   |
+|--------------|----------:|----------:|-------:|
+| **EXOSPHID** | 1,600,755 | 1,600,755 | 40.6 s |
 
 ---
 
 ## 1. Photochemical Database Tests
 
-| Submodule | Passed | Total | Time |
-|------------|--------:|--------:|------:|
-| **TOTAL PHOTODATABASE** | 443 | 443 | 9.7 s |
-| **Photodatabase Tables Validation** | 354 | 354 | 7.3 s |
-| **Functions: is_photoreaction_occuring, get_current_reaction ** | 19 | 19 | 0.7 s |
-| **Vibrorotational energy** | 38 | 38 | 0.1 s |
-| **Electronic energy** | 12 | 12 | 0.0 s |
-| **Species masses** | 20 | 20 | 0.0 s |
+| Submodule                                                       | Passed | Total | Time  |
+|-----------------------------------------------------------------|-------:|------:|------:|
+| **TOTAL PHOTODATABASE**                                         | 529    | 529   | 12.7 s |
+| Photodatabase Tables Validation                                 | 446    | 446   | 9.4 s |
+| Functions: is_photoreaction_occuring, get_current_reaction      | 21     | 21    | 0.8 s |
+| Vibrorotational energy                                          | 38     | 38    | 0.1 s |
+| Electronic energy                                               | 12     | 12    | 0.0 s |
+| Species masses                                                  | 12     | 12    | 0.0 s |
 
 These tests focus on ensuring **completeness, consistency, and correctness** of all species data within the photochemical database.  
 For guidance on database construction and species implementation, refer to the [Photochemical Database](https://github.com/charligolea/EXOSPHID/wiki/Photochemical-Database) wiki chapter.
@@ -93,11 +93,11 @@ Additional physical and numerical checks include:
 
 ## 2. Solar Database Tests
 
-| Submodule | Passed | Total | Time |
-|------------|--------:|--------:|------:|
-| **TOTAL SOLAR DATABASE** | 253 | 253 | 6.1 s |
-| **solar_database.jl** | 73 | 73 | 0.3 s |
-| **solar_spectrum.jl** | 180 | 180 | 0.3 s |
+| Submodule                | Passed | Total  | Time   |
+|--------------------------|-------:|-------:|-------:|
+| **TOTAL SOLAR DATABASE** | 40,081 | 40,081 | 10.5 s |
+| solar_database.jl        | 40,000 | 40,000 | 7.3 s  |
+| solar_spectrum.jl        | 81     | 81     | 0.2 s  |
 
 These tests focus on ensuring **consistency, completeness, and correctness** of the solar flux data and wavelength bins used throughout EXOSPHID.  
 For guidance on solar data structure and flux normalization, refer to the [Solar Database](https://github.com/charligolea/EXOSPHID/wiki/Solar-Database) wiki chapter.
@@ -143,24 +143,21 @@ Now we perform a large number of tests (10,000 each time) for all possible react
 - If excess energy is 0, **product velocities are 0**; if excess energy is non-zero, product velocities **cannot simultaneously be 0**.  
 - Product velocity outputs are provided in the **correct format and type**, both for **simple** and **multiple reaction logic**.
 
-| Submodule | Passed | Total | Time |
-|------------|--------:|--------:|------:|
-| **PHOTOREACTIONS** | 1,530,143 | 1,530,143 | 22.9 s |
-|  |  |  |  |
-| **SimplePhotodissociation.jl** | 1,140,112 | 1,140,112 | 17.1 s |
-| random_unit_tuple() | 3 | 3 | 0.5 s |
-| calculate_photon_momentum() | 2 | 2 | 0.0 s |
-| calculate_excess_energy_dissociation_dissociation() | 3 | 3 | 0.3 s |
-| Test Positive excess energy and velocities | 620,000 | 620,000 | 9.3 s |
-| simulate_photodissociation() output type | 520,000 | 520,000 | 6.0 s |
-| multiple_photodissociation() output type and length | 104 | 104 | 0.9 s |
-|  |  |  |  |
-| **SimplePhotoionisation.jl** | 390,031 | 390,031 | 5.3 s |
-| random_unit_tuple() | 3 | 3 | 0.0 s |
-| calculate_photon_momentum() | 2 | 2 | 0.0 s |
-| Test Positive excess energy and velocities | 260,000 | 260,000 | 3.9 s |
-| simulate_photoionisation() output type | 130,000 | 130,000 | 1.2 s |
-| multiple_photoionisation() output type and size | 26 | 26 | 0.2 s |
+| Submodule                                           | Passed    | Total     | Time   |
+|-----------------------------------------------------|----------:|----------:|-------:|
+| **PHOTOREACTIONS**                                  | 1,560,145 | 1,530,143 | 17.3 s |
+|                                                     |           |           |        |
+| **SimplePhotodissociation.jl**                      | 1,140,112 | 1,140,112 | 13.3 s |
+| Various functions                                   | 7         | 7         | 1.3 s  |
+| Test Positive excess energy and velocities          | 620,000   | 620,000   | 6.3 s  |
+| simulate_photodissociation() output type            | 520,000   | 520,000   | 4.3 s  |
+| multiple_photodissociation() output type and length | 104       | 104       | 1.3 s  |
+|                                                     |           |           |        |
+| **SimplePhotoionisation.jl**                        | 420,033   | 420,033   | 3.6 s  |
+| Various functions                                   | 5         | 5         | 0.0 s  |
+| Test Positive excess energy and velocities          | 280,000   | 280,000   | 2.7 s  |
+| simulate_photoionisation() output type              | 140,000   | 140,000   | 0.8 s  |
+| multiple_photoionisation() output type and size     | 28        | 28        | 0.1 s  |
 
 ---
 
