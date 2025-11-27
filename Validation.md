@@ -99,9 +99,9 @@ Simulation results are shown with error bars corresponding to half the standard 
 ---
 
 #### 2.1.2. Second dissociation pathway: $H_2O + \gamma \rightarrow O + H + H$  (~5.5–6 % occurrence)
-
+<img width="1100" alt="H2O_results_2viridis" src="https://github.com/user-attachments/assets/973509b2-7a3e-4dc6-bcb8-c4c76861cfd1" />
 <p align="center">
-<img width="1100" alt="H2O2" src="https://github.com/user-attachments/assets/5b92bd3b-de03-4e11-96b3-3d4f5d1b9b66" />
+
 </p>
 
 <p align="center"><b>Figure 3:</b> Product exothermic velocities for second water photodissociation process.</p>
@@ -134,7 +134,7 @@ It remains unknown where further discrepancies for these reaction might be arisi
 #### 2.1.4. Fourth dissociation pathway: $H_2O + \gamma \rightarrow OH(A^2\Sigma) + H$  (~3.6–4.1 % occurrence)
 
 <p align="center">
-<img width="1100" alt="H2O4" src="https://github.com/user-attachments/assets/d2592eb4-e792-48df-ad1b-3c548f802ab7" />
+<img width="1100" alt="H2O_results_4viridis" src="https://github.com/user-attachments/assets/1455cf07-15db-482c-b566-44544b0f562f" />
 </p>
 
 <p align="center"><b>Figure 5:</b> Product exothermic velocities for final water photodissociation process.</p>
