@@ -18,13 +18,13 @@ Currently, `EXOSPHID` features a built-in database containing information on pho
 The database, which may be found, updated and expanded in [`src/database/species/`](https://github.com/charligolea/EXOSPHID/tree/main/src/database/species/), includes details such as photodestruction pathways, branching ratios, photon absorption cross sections, solar flux distributions, reaction thresholds, and photodestruction rates. These rates are derived from literature and original thesis work.  
 
 <p align="center">
-<img width="600" alt="rates_overview" src="https://github.com/user-attachments/assets/b0abfbff-d6f1-4c31-a08c-24d197e01f35" />
+<img width="600" alt="rates_overview" src="https://github.com/user-attachments/assets/d9d25e35-ada4-4bbf-9a92-78113a21cfac" />
 </p>
 
 <p align="center"><b>Figure 0.1:</b> Overview of photodestruction rates for <b>EXOSPHID</b> species.
 
 <p align="center">
-<img width="600" alt="lifetimes_overview" src="https://github.com/user-attachments/assets/2b81e0e5-6174-4ff8-9134-6395cb1432c8" />
+<img width="600" alt="lifetimes_overview" src="https://github.com/user-attachments/assets/6ba68561-3eae-41b1-a7bd-8a2e5adcc69d" />
 </p>
 
 <p align="center"><b>Figure 0.2:</b> Overview of <b>EXOSPHID</b> species lifetimes.</p>
