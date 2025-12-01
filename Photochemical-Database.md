@@ -419,7 +419,7 @@ with a threshold energy of 17.56 eV ($\lambda = 706.00 Å$) ([W. Huebner & Mukhe
 Photoionisation cross-sectional data from [Marr & West, 1976](https://www.sciencedirect.com/science/article/pii/0092640X76900152) is available up until $703 Å$. Between 703 $Å$ and the threshold wavelength of 706 $Å$, absorption cross-sections were assumed to be constant. This may explain the tiny deviations in the photodestruction rates calculated for `EXOSPHID`. Cross-section dependent solar flux was extracted, as usual, from the database in [Huebner, Keady, & Lion, 1992](https://ui.adsabs.harvard.edu/abs/1992Ap%26SS.195....) and are shown in Figure 10.1.
 
 <p align="center">
-<img width="600" alt="Arrates" src="https://github.com/user-attachments/assets/f1b669bc-7319-4a17-9886-0328c0c701f0" />
+<img width="600" alt="Arrates" src="https://github.com/user-attachments/assets/d1d4c47c-d706-40c1-b556-eaf47cf017af" />
 </p>
 
 <p align="center"><b>Figure 10.1:</b> Photodestruction rates for Argon</p>
