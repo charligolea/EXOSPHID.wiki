@@ -201,14 +201,13 @@ $$
 where $k$ is the photodestruction rate of the species, a photon energy is selected based on the weighted/normalized solar fluxes stored in the [`solar_database.jl`](https://github.com/charligolea/EXOSPHID/tree/main/src/solar_database.jl) script (see [Photochemical Database](https://github.com/charligolea/EXOSPHID/wiki/Photochemical-Database) wiki chapter).  
 
 <p align="center">
-<img width="600" alt="PH_prob_quiet" src="https://github.com/user-attachments/assets/5a8f3a5d-c107-4a5a-b5f0-8f0d7ea94442" />
+<img width="600" alt="PH_prob_quiet" src="https://github.com/user-attachments/assets/5f12216e-3b33-4b0f-b29e-c02c6c24ab17" />
 </p>
 <p align="center"><b>Figure 4:</b> Evolution of photodestruction probability with input $dt$ for `EXOSPHID` species (quiet Sun). </p>
 
 
-
 <p align="center">
-<img width="600" alt="PH_prob_active" src="https://github.com/user-attachments/assets/d932bd55-b81e-499f-8af5-3703d58f2c5e" />
+<img width="600" alt="PH_prob_active" src="https://github.com/user-attachments/assets/bb3a05a5-c344-43a4-82db-566a100abb63" />
 </p>
 <p align="center"><b>Figure 5:</b> Evolution of photodestruction probability with input $dt$ for `EXOSPHID` species (active Sun). </p>
 
